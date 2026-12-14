@@ -1,58 +1,296 @@
 {
-"overview": [
-  {"part":"Listening","time":"30 min (+10 min transfer on paper, 2 min on computer)","both":true,"text":"4 parts, 40 questions. Same for Academic and General Training. Part 1: everyday conversation (form filling). Part 2: one speaker, everyday topic. Part 3: students/tutor discussion. Part 4: university lecture. You hear each recording ONCE."},
-  {"part":"Reading","time":"60 min","both":false,"text":"40 questions. Academic: 3 long texts from books, journals, magazines. General Training: Section 1 everyday notices and adverts, Section 2 work-related texts, Section 3 one longer general-interest text. No extra transfer time."},
-  {"part":"Writing","time":"60 min","both":false,"text":"Task 1 (20 min, 150+ words): Academic = describe a graph, table, chart, map or process. General Training = write a letter (formal, semi-formal or informal). Task 2 (40 min, 250+ words): an essay, same style for both tests. Task 2 counts double."},
-  {"part":"Speaking","time":"11–14 min","both":true,"text":"Same for both tests. Part 1: questions about you (4–5 min). Part 2: talk for 1–2 min from a cue card after 1 min preparation. Part 3: deeper discussion (4–5 min)."},
-  {"part":"Which test?","time":"","both":true,"text":"Academic: university study and some professional registration. General Training: work, migration (e.g. Canada, Australia, UK work routes) and training below degree level. Check exactly which test and band your visa or employer asks for."},
-  {"part":"Band scores","time":"","both":true,"text":"Each skill is scored 0–9 in half bands. Your overall band is the average of the four, rounded to the nearest half (e.g. 6.25 → 6.5, 6.75 → 7). Writing and Speaking are marked on 4 criteria, 25% each: Task response, Coherence & cohesion, Vocabulary (lexical resource), Grammar range & accuracy (Speaking: Fluency, Vocabulary, Grammar, Pronunciation)."}
-],
-"writing": [
-  {"id":"w-a1","test":"academic","task":1,"title":"Academic Task 1: line graph","minutes":20,"min_words":150,
-   "prompt":"The graph below shows the percentage of households with high-speed internet access in three countries between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-   "chart":{"type":"line","title":"Households with high-speed internet (%)","unit":"%","x":["2000","2005","2010","2015","2020"],"series":[{"name":"UAE","values":[10,28,64,90,99]},{"name":"Germany","values":[22,45,68,80,88]},{"name":"Pakistan","values":[1,3,8,20,35]}],"note":"Practice data for this exercise, not official statistics."},
-   "plan":["Paragraph 1: paraphrase the question (one sentence).","Paragraph 2: overview – the 2–3 biggest trends, no numbers.","Paragraph 3: details for the group that starts high / grows fastest, with numbers.","Paragraph 4: details for the other line(s) and comparisons.","No opinion and no conclusion paragraph. Aim for 160–190 words."],
-   "model":"The line graph compares the proportion of homes with high-speed internet in the UAE, Germany and Pakistan over a twenty-year period from 2000 to 2020.\n\nOverall, access rose in all three countries, but the UAE saw the most dramatic growth, overtaking Germany to finish with almost universal coverage. Pakistan, by contrast, remained far behind the other two throughout the period.\n\nIn 2000, Germany had the highest figure, at 22%, more than double that of the UAE (10%). Over the following decade, however, the UAE's figure climbed rapidly to 64%, while Germany's increased more steadily to 68%. The UAE overtook Germany shortly after 2010 and reached 99% by 2020, compared with 88% in Germany.\n\nPakistan started from a very low base of just 1%, and growth was slow in the first ten years, reaching only 8% in 2010. After that, the rate of increase accelerated, and the percentage more than quadrupled to 35% by the end of the period. Nevertheless, this was still roughly a third of the UAE's level.",
-   "tips":["Write the overview: without it you cannot get above Band 5 for Task Achievement.","Group information; don't describe every single number.","Use the past tense for past dates. Use 'is expected to' only for future projections.","Vary language: rose / increased / climbed; a rise / an increase / growth."]},
-  {"id":"w-g1","test":"general","task":1,"title":"General Training Task 1: complaint letter","minutes":20,"min_words":150,
-   "prompt":"The air conditioning in the flat you rent has stopped working and the landlord has not repaired it. Write a letter to the landlord. In your letter: describe the problem, explain how it is affecting you, and say what you would like the landlord to do. Write at least 150 words. You do NOT need to write any addresses. Begin your letter as follows: Dear Mr Hassan,",
-   "plan":["Opening line: who you are + why you are writing.","Paragraph for bullet 1: describe the problem (when, what happened, what you've already done).","Paragraph for bullet 2: how it affects you (be specific).","Paragraph for bullet 3: what you want and by when.","Polite close. Known name → Yours sincerely. Unknown name (Dear Sir or Madam) → Yours faithfully. Friend → Best wishes."],
-   "model":"Dear Mr Hassan,\n\nI am the tenant of Flat 504 in Al Noor Building, and I am writing to complain about the air conditioning unit, which has not been working for the past ten days.\n\nThe problem began on 2 June, when the unit in the living room started making a loud noise and then stopped cooling completely. I reported this to you by phone the same day and again by email on 5 June, but unfortunately no technician has come to inspect it so far.\n\nAs you know, temperatures are currently above 45 degrees, and the flat has become extremely uncomfortable. My two young children are unable to sleep properly at night, and I have had to work from a café during the day because it is impossible to concentrate at home.\n\nI would therefore be grateful if you could arrange for the unit to be repaired or replaced by the end of this week. If this is not possible, I would ask you to consider a reduction in this month's rent.\n\nI look forward to your prompt reply.\n\nYours sincerely,\nShakeel",
-   "tips":["Cover all three bullet points fully: a missing bullet limits your Task Achievement band.","Match the tone to the reader: formal for a company or stranger, semi-formal for a known landlord or manager, informal for a friend.","Invent realistic details (dates, numbers, names) to make the letter convincing.","Don't write addresses."]},
-  {"id":"w-t2a","test":"both","task":2,"title":"Task 2: opinion essay (agree/disagree)","minutes":40,"min_words":250,
-   "prompt":"Some people believe that working from home is better for both employees and employers. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-   "plan":["Introduction (2–3 sentences): paraphrase the topic + your clear position.","Body 1: main reason for your view – explain – example.","Body 2: second reason, or the opposing view and why it is weaker.","Conclusion: restate your position in new words. No new ideas.","Aim for 270–300 words. Leave 3–4 minutes to check."],
-   "model":"Since the pandemic, many companies have allowed staff to work remotely, and some people argue that this arrangement benefits both workers and businesses. While I accept that working from home has certain drawbacks, I largely agree with this view.\n\nThe most obvious advantage for employees is the time and money saved on commuting. In large cities such as Dubai, a daily journey to the office can easily take two hours, which leaves workers tired before they have even started. Working from home allows people to spend this time with their families or on exercise, which in turn tends to improve their wellbeing and productivity. Employers also benefit, as they can reduce the cost of office space and recruit talented people who live far away or even in other countries. Several studies have also found that remote staff take fewer sick days, partly because they are less exposed to colds and other infections spread in crowded offices.\n\nAdmittedly, remote work is not suitable for every situation. Junior staff may learn more slowly without experienced colleagues nearby, and some employees find it difficult to separate work from family life. In addition, jobs that require physical presence, such as nursing or maintaining hardware in a data centre, simply cannot be done from home. However, these problems can largely be solved through a hybrid model, in which staff come into the office two or three days a week for training and teamwork, and work remotely for the rest.\n\nIn conclusion, although home working has some limitations, I believe its benefits for both sides outweigh them in most office-based jobs, particularly when it is combined with regular time in the workplace.",
-   "tips":["Answer the exact question: 'to what extent' needs a clear position (completely / largely / partly).","One main idea per body paragraph, fully developed with explanation and an example.","Don't memorise whole essays: examiners spot them and the band is lowered. Memorise structures and phrases instead.","Under 250 words loses marks. Over 320 words usually adds mistakes, not marks."]},
-  {"id":"w-t2b","test":"both","task":2,"title":"Task 2: discussion + opinion","minutes":40,"min_words":250,
-   "prompt":"Some people think that governments should spend money on public services such as hospitals and schools, while others believe more should be spent on protecting the environment. Discuss both views and give your own opinion. Write at least 250 words.",
-   "plan":["Introduction: paraphrase both views + your opinion in one sentence.","Body 1: why some prefer public services – reasons and example.","Body 2: why others prioritise the environment – reasons and example.","Your opinion can go in Body 2 or in the conclusion, but it must be clear.","Conclusion: summarise both sides + your view."],
-   "model":"Governments have limited budgets, so deciding where to spend public money is always controversial. Some argue that services such as healthcare and education should come first, whereas others believe that protecting the environment deserves more funding. In my view, the two goals are closely connected and should be pursued together.\n\nOn the one hand, there are strong reasons to prioritise public services. Hospitals and schools meet people's most basic needs, and their benefits are immediate and visible. In developing countries such as Pakistan, millions of children are still out of school, and many rural areas lack even a basic clinic. For these communities, spending on long-term environmental projects may seem like a luxury when people are suffering today.\n\nOn the other hand, environmental damage threatens the very services that governments aim to provide. Air pollution fills hospitals with patients suffering from asthma and heart disease, while floods and heatwaves caused by climate change destroy schools and roads. The 2022 floods in Pakistan, for instance, damaged thousands of schools and cost the economy billions of dollars. Investing in clean energy and flood defences can therefore prevent far greater costs in the future. Moreover, a cleaner environment reduces the long-term pressure on public services themselves, since fewer people fall ill and fewer schools need to be rebuilt.\n\nIn conclusion, although improving hospitals and schools may appear more urgent, I believe governments should not treat environmental protection as a separate or less important goal. A healthy environment is essential for a healthy and well-educated population, so a balanced budget that supports both is the most sensible approach.",
-   "tips":["Discuss BOTH views in roughly equal depth, then give YOUR opinion clearly.","Use 'Some argue… / Others believe…' for the views and 'In my view…' for yours.","Linking words help coherence, but don't start every sentence with one.","Use real examples carefully; a general but specific-sounding example is also fine."]}
-],
-"reading": [
-  {"id":"r-a1","test":"academic","title":"Academic Reading: Turning seawater into drinking water","minutes":20,
-   "passage":[
+ "overview": [
+  {
+   "part": "Listening",
+   "time": "30 min (+10 min transfer on paper, 2 min on computer)",
+   "both": true,
+   "text": "4 parts, 40 questions. Same for Academic and General Training. Part 1: everyday conversation (form filling). Part 2: one speaker, everyday topic. Part 3: students/tutor discussion. Part 4: university lecture. You hear each recording ONCE."
+  },
+  {
+   "part": "Reading",
+   "time": "60 min",
+   "both": false,
+   "text": "40 questions. Academic: 3 long texts from books, journals, magazines. General Training: Section 1 everyday notices and adverts, Section 2 work-related texts, Section 3 one longer general-interest text. No extra transfer time."
+  },
+  {
+   "part": "Writing",
+   "time": "60 min",
+   "both": false,
+   "text": "Task 1 (20 min, 150+ words): Academic = describe a graph, table, chart, map or process. General Training = write a letter (formal, semi-formal or informal). Task 2 (40 min, 250+ words): an essay, same style for both tests. Task 2 counts double."
+  },
+  {
+   "part": "Speaking",
+   "time": "11–14 min",
+   "both": true,
+   "text": "Same for both tests. Part 1: questions about you (4–5 min). Part 2: talk for 1–2 min from a cue card after 1 min preparation. Part 3: deeper discussion (4–5 min)."
+  },
+  {
+   "part": "Which test?",
+   "time": "",
+   "both": true,
+   "text": "Academic: university study and some professional registration. General Training: work, migration (e.g. Canada, Australia, UK work routes) and training below degree level. Check exactly which test and band your visa or employer asks for."
+  },
+  {
+   "part": "Band scores",
+   "time": "",
+   "both": true,
+   "text": "Each skill is scored 0–9 in half bands. Your overall band is the average of the four, rounded to the nearest half (e.g. 6.25 → 6.5, 6.75 → 7). Writing and Speaking are marked on 4 criteria, 25% each: Task response, Coherence & cohesion, Vocabulary (lexical resource), Grammar range & accuracy (Speaking: Fluency, Vocabulary, Grammar, Pronunciation)."
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-a1",
+   "test": "academic",
+   "task": 1,
+   "title": "Academic Task 1: line graph",
+   "minutes": 20,
+   "min_words": 150,
+   "prompt": "The graph below shows the percentage of households with high-speed internet access in three countries between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "line",
+    "title": "Households with high-speed internet (%)",
+    "unit": "%",
+    "x": [
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2020"
+    ],
+    "series": [
+     {
+      "name": "UAE",
+      "values": [
+       10,
+       28,
+       64,
+       90,
+       99
+      ]
+     },
+     {
+      "name": "Germany",
+      "values": [
+       22,
+       45,
+       68,
+       80,
+       88
+      ]
+     },
+     {
+      "name": "Pakistan",
+      "values": [
+       1,
+       3,
+       8,
+       20,
+       35
+      ]
+     }
+    ],
+    "note": "Practice data for this exercise, not official statistics."
+   },
+   "plan": [
+    "Paragraph 1: paraphrase the question (one sentence).",
+    "Paragraph 2: overview – the 2–3 biggest trends, no numbers.",
+    "Paragraph 3: details for the group that starts high / grows fastest, with numbers.",
+    "Paragraph 4: details for the other line(s) and comparisons.",
+    "No opinion and no conclusion paragraph. Aim for 160–190 words."
+   ],
+   "model": "The line graph compares the proportion of homes with high-speed internet in the UAE, Germany and Pakistan over a twenty-year period from 2000 to 2020.\n\nOverall, access rose in all three countries, but the UAE saw the most dramatic growth, overtaking Germany to finish with almost universal coverage. Pakistan, by contrast, remained far behind the other two throughout the period.\n\nIn 2000, Germany had the highest figure, at 22%, more than double that of the UAE (10%). Over the following decade, however, the UAE's figure climbed rapidly to 64%, while Germany's increased more steadily to 68%. The UAE overtook Germany shortly after 2010 and reached 99% by 2020, compared with 88% in Germany.\n\nPakistan started from a very low base of just 1%, and growth was slow in the first ten years, reaching only 8% in 2010. After that, the rate of increase accelerated, and the percentage more than quadrupled to 35% by the end of the period. Nevertheless, this was still roughly a third of the UAE's level.",
+   "tips": [
+    "Write the overview: without it you cannot get above Band 5 for Task Achievement.",
+    "Group information; don't describe every single number.",
+    "Use the past tense for past dates. Use 'is expected to' only for future projections.",
+    "Vary language: rose / increased / climbed; a rise / an increase / growth."
+   ]
+  },
+  {
+   "id": "w-g1",
+   "test": "general",
+   "task": 1,
+   "title": "General Training Task 1: complaint letter",
+   "minutes": 20,
+   "min_words": 150,
+   "prompt": "The air conditioning in the flat you rent has stopped working and the landlord has not repaired it. Write a letter to the landlord. In your letter: describe the problem, explain how it is affecting you, and say what you would like the landlord to do. Write at least 150 words. You do NOT need to write any addresses. Begin your letter as follows: Dear Mr Hassan,",
+   "plan": [
+    "Opening line: who you are + why you are writing.",
+    "Paragraph for bullet 1: describe the problem (when, what happened, what you've already done).",
+    "Paragraph for bullet 2: how it affects you (be specific).",
+    "Paragraph for bullet 3: what you want and by when.",
+    "Polite close. Known name → Yours sincerely. Unknown name (Dear Sir or Madam) → Yours faithfully. Friend → Best wishes."
+   ],
+   "model": "Dear Mr Hassan,\n\nI am the tenant of Flat 504 in Al Noor Building, and I am writing to complain about the air conditioning unit, which has not been working for the past ten days.\n\nThe problem began on 2 June, when the unit in the living room started making a loud noise and then stopped cooling completely. I reported this to you by phone the same day and again by email on 5 June, but unfortunately no technician has come to inspect it so far.\n\nAs you know, temperatures are currently above 45 degrees, and the flat has become extremely uncomfortable. My two young children are unable to sleep properly at night, and I have had to work from a café during the day because it is impossible to concentrate at home.\n\nI would therefore be grateful if you could arrange for the unit to be repaired or replaced by the end of this week. If this is not possible, I would ask you to consider a reduction in this month's rent.\n\nI look forward to your prompt reply.\n\nYours sincerely,\nShakeel",
+   "tips": [
+    "Cover all three bullet points fully: a missing bullet limits your Task Achievement band.",
+    "Match the tone to the reader: formal for a company or stranger, semi-formal for a known landlord or manager, informal for a friend.",
+    "Invent realistic details (dates, numbers, names) to make the letter convincing.",
+    "Don't write addresses."
+   ]
+  },
+  {
+   "id": "w-t2a",
+   "test": "both",
+   "task": 2,
+   "title": "Task 2: opinion essay (agree/disagree)",
+   "minutes": 40,
+   "min_words": 250,
+   "prompt": "Some people believe that working from home is better for both employees and employers. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "plan": [
+    "Introduction (2–3 sentences): paraphrase the topic + your clear position.",
+    "Body 1: main reason for your view – explain – example.",
+    "Body 2: second reason, or the opposing view and why it is weaker.",
+    "Conclusion: restate your position in new words. No new ideas.",
+    "Aim for 270–300 words. Leave 3–4 minutes to check."
+   ],
+   "model": "Since the pandemic, many companies have allowed staff to work remotely, and some people argue that this arrangement benefits both workers and businesses. While I accept that working from home has certain drawbacks, I largely agree with this view.\n\nThe most obvious advantage for employees is the time and money saved on commuting. In large cities such as Dubai, a daily journey to the office can easily take two hours, which leaves workers tired before they have even started. Working from home allows people to spend this time with their families or on exercise, which in turn tends to improve their wellbeing and productivity. Employers also benefit, as they can reduce the cost of office space and recruit talented people who live far away or even in other countries. Several studies have also found that remote staff take fewer sick days, partly because they are less exposed to colds and other infections spread in crowded offices.\n\nAdmittedly, remote work is not suitable for every situation. Junior staff may learn more slowly without experienced colleagues nearby, and some employees find it difficult to separate work from family life. In addition, jobs that require physical presence, such as nursing or maintaining hardware in a data centre, simply cannot be done from home. However, these problems can largely be solved through a hybrid model, in which staff come into the office two or three days a week for training and teamwork, and work remotely for the rest.\n\nIn conclusion, although home working has some limitations, I believe its benefits for both sides outweigh them in most office-based jobs, particularly when it is combined with regular time in the workplace.",
+   "tips": [
+    "Answer the exact question: 'to what extent' needs a clear position (completely / largely / partly).",
+    "One main idea per body paragraph, fully developed with explanation and an example.",
+    "Don't memorise whole essays: examiners spot them and the band is lowered. Memorise structures and phrases instead.",
+    "Under 250 words loses marks. Over 320 words usually adds mistakes, not marks."
+   ]
+  },
+  {
+   "id": "w-t2b",
+   "test": "both",
+   "task": 2,
+   "title": "Task 2: discussion + opinion",
+   "minutes": 40,
+   "min_words": 250,
+   "prompt": "Some people think that governments should spend money on public services such as hospitals and schools, while others believe more should be spent on protecting the environment. Discuss both views and give your own opinion. Write at least 250 words.",
+   "plan": [
+    "Introduction: paraphrase both views + your opinion in one sentence.",
+    "Body 1: why some prefer public services – reasons and example.",
+    "Body 2: why others prioritise the environment – reasons and example.",
+    "Your opinion can go in Body 2 or in the conclusion, but it must be clear.",
+    "Conclusion: summarise both sides + your view."
+   ],
+   "model": "Governments have limited budgets, so deciding where to spend public money is always controversial. Some argue that services such as healthcare and education should come first, whereas others believe that protecting the environment deserves more funding. In my view, the two goals are closely connected and should be pursued together.\n\nOn the one hand, there are strong reasons to prioritise public services. Hospitals and schools meet people's most basic needs, and their benefits are immediate and visible. In developing countries such as Pakistan, millions of children are still out of school, and many rural areas lack even a basic clinic. For these communities, spending on long-term environmental projects may seem like a luxury when people are suffering today.\n\nOn the other hand, environmental damage threatens the very services that governments aim to provide. Air pollution fills hospitals with patients suffering from asthma and heart disease, while floods and heatwaves caused by climate change destroy schools and roads. The 2022 floods in Pakistan, for instance, damaged thousands of schools and cost the economy billions of dollars. Investing in clean energy and flood defences can therefore prevent far greater costs in the future. Moreover, a cleaner environment reduces the long-term pressure on public services themselves, since fewer people fall ill and fewer schools need to be rebuilt.\n\nIn conclusion, although improving hospitals and schools may appear more urgent, I believe governments should not treat environmental protection as a separate or less important goal. A healthy environment is essential for a healthy and well-educated population, so a balanced budget that supports both is the most sensible approach.",
+   "tips": [
+    "Discuss BOTH views in roughly equal depth, then give YOUR opinion clearly.",
+    "Use 'Some argue… / Others believe…' for the views and 'In my view…' for yours.",
+    "Linking words help coherence, but don't start every sentence with one.",
+    "Use real examples carefully; a general but specific-sounding example is also fine."
+   ]
+  }
+ ],
+ "reading": [
+  {
+   "id": "r-a1",
+   "test": "academic",
+   "title": "Academic Reading: Turning seawater into drinking water",
+   "minutes": 20,
+   "passage": [
     "A. For centuries, sailors and coastal communities have known that it is possible to make seawater drinkable by boiling it and collecting the steam. Yet it was only in the second half of the twentieth century that desalination became a source of water for entire cities. Today, more than 20,000 desalination plants operate worldwide, and the countries of the Arabian Gulf are among the largest users, relying on the technology for most of their domestic water.",
     "B. Early large-scale plants used thermal methods, in which seawater is heated until it evaporates, leaving the salt behind. The vapour is then cooled and condensed into fresh water. In the Gulf, these plants were often built next to power stations so that waste heat from electricity generation could be reused. Although reliable, thermal desalination consumes enormous amounts of energy, which made it practical mainly in regions where oil and gas were cheap.",
     "C. Since the 1990s, a second method, reverse osmosis, has gradually taken over. Instead of boiling the water, reverse osmosis pushes it at high pressure through extremely fine membranes that allow water molecules to pass but block salt. Improvements in membrane design and in devices that recover energy from the high-pressure stream have reduced the electricity needed per cubic metre of water by more than half since the 1980s. As a result, most new plants built in the last two decades use reverse osmosis.",
     "D. Desalination is not without its critics. Every litre of fresh water produced leaves behind roughly one and a half litres of brine, a concentrated salt solution that may also contain chemicals used to clean the membranes. When this brine is released back into shallow, enclosed seas such as the Gulf, it can raise local salinity and harm marine life near the outlet pipes. Some researchers argue that the long-term effects on the Gulf's coral reefs are still not fully understood.",
     "E. Engineers are now exploring ways to reduce this impact. One approach is to spread the brine over a wider area using diffusers, so that it mixes more quickly with the surrounding water. Another is to extract valuable minerals, such as magnesium and lithium, from the brine, turning a waste product into a potential source of income. Meanwhile, several new plants in the region are powered by solar energy, which could make desalinated water far less dependent on fossil fuels in the future."
    ],
-   "questions":[
-    {"type":"tfng","q":"Desalination supplied water to whole cities before 1950.","a":"FALSE","why":"Paragraph A: it was only in the second half of the 20th century that it supplied entire cities."},
-    {"type":"tfng","q":"Gulf countries get most of the water for their homes from desalination.","a":"TRUE","why":"Paragraph A: they rely on the technology for most of their domestic water."},
-    {"type":"tfng","q":"Thermal plants in the Gulf were often located beside power stations.","a":"TRUE","why":"Paragraph B: they were often built next to power stations to reuse waste heat."},
-    {"type":"tfng","q":"Reverse osmosis plants are cheaper to build than thermal plants.","a":"NOT GIVEN","why":"The passage compares energy use, not building costs."},
-    {"type":"mcq","q":"Why has reverse osmosis become the most common method?","options":["It does not use any electricity.","It needs far less energy than it used to.","It produces no brine.","It was invented before thermal methods."],"a":1,"why":"Paragraph C: energy per cubic metre fell by more than half, so most new plants use it."},
-    {"type":"mcq","q":"What is the main concern about brine in the Gulf?","options":["It makes the drinking water salty.","It damages the membranes.","It can raise salinity and harm sea life near outlets.","It is too expensive to transport."],"a":2,"why":"Paragraph D: brine can raise local salinity and harm marine life."},
-    {"type":"gap","q":"For each litre of fresh water, about ______ litres of brine are produced. (Write a NUMBER and/or ONE WORD.)","a":["1.5","one and a half","1 1/2","one-and-a-half"],"why":"Paragraph D: roughly one and a half litres of brine."},
-    {"type":"gap","q":"Devices called ______ help brine mix faster with seawater. (ONE WORD)","a":["diffusers"],"why":"Paragraph E: spread the brine using diffusers."},
-    {"type":"heading","q":"Which paragraph mentions earning money from a waste product?","options":["A","B","C","D","E"],"a":4,"why":"Paragraph E: extracting minerals turns waste into a potential source of income."},
-    {"type":"heading","q":"Which paragraph explains how the older method works?","options":["A","B","C","D","E"],"a":1,"why":"Paragraph B describes thermal desalination: heating, evaporation, condensing."}
-   ]},
-  {"id":"r-g1","test":"general","title":"General Training Reading: Staff guide to annual leave","minutes":20,
-   "passage":[
+   "questions": [
+    {
+     "type": "tfng",
+     "q": "Desalination supplied water to whole cities before 1950.",
+     "a": "FALSE",
+     "why": "Paragraph A: it was only in the second half of the 20th century that it supplied entire cities."
+    },
+    {
+     "type": "tfng",
+     "q": "Gulf countries get most of the water for their homes from desalination.",
+     "a": "TRUE",
+     "why": "Paragraph A: they rely on the technology for most of their domestic water."
+    },
+    {
+     "type": "tfng",
+     "q": "Thermal plants in the Gulf were often located beside power stations.",
+     "a": "TRUE",
+     "why": "Paragraph B: they were often built next to power stations to reuse waste heat."
+    },
+    {
+     "type": "tfng",
+     "q": "Reverse osmosis plants are cheaper to build than thermal plants.",
+     "a": "NOT GIVEN",
+     "why": "The passage compares energy use, not building costs."
+    },
+    {
+     "type": "mcq",
+     "q": "Why has reverse osmosis become the most common method?",
+     "options": [
+      "It does not use any electricity.",
+      "It needs far less energy than it used to.",
+      "It produces no brine.",
+      "It was invented before thermal methods."
+     ],
+     "a": 1,
+     "why": "Paragraph C: energy per cubic metre fell by more than half, so most new plants use it."
+    },
+    {
+     "type": "mcq",
+     "q": "What is the main concern about brine in the Gulf?",
+     "options": [
+      "It makes the drinking water salty.",
+      "It damages the membranes.",
+      "It can raise salinity and harm sea life near outlets.",
+      "It is too expensive to transport."
+     ],
+     "a": 2,
+     "why": "Paragraph D: brine can raise local salinity and harm marine life."
+    },
+    {
+     "type": "gap",
+     "q": "For each litre of fresh water, about ______ litres of brine are produced. (Write a NUMBER and/or ONE WORD.)",
+     "a": [
+      "1.5",
+      "one and a half",
+      "1 1/2",
+      "one-and-a-half"
+     ],
+     "why": "Paragraph D: roughly one and a half litres of brine."
+    },
+    {
+     "type": "gap",
+     "q": "Devices called ______ help brine mix faster with seawater. (ONE WORD)",
+     "a": [
+      "diffusers"
+     ],
+     "why": "Paragraph E: spread the brine using diffusers."
+    },
+    {
+     "type": "heading",
+     "q": "Which paragraph mentions earning money from a waste product?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 4,
+     "why": "Paragraph E: extracting minerals turns waste into a potential source of income."
+    },
+    {
+     "type": "heading",
+     "q": "Which paragraph explains how the older method works?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 1,
+     "why": "Paragraph B describes thermal desalination: heating, evaporation, condensing."
+    }
+   ]
+  },
+  {
+   "id": "r-g1",
+   "test": "general",
+   "title": "General Training Reading: Staff guide to annual leave",
+   "minutes": 20,
+   "passage": [
     "STAFF GUIDE: ANNUAL LEAVE AND PUBLIC HOLIDAYS",
     "Entitlement. All full-time employees who have completed their probation period are entitled to 30 calendar days of paid annual leave per year. Employees still on probation may take unpaid leave only, with the written approval of their line manager. Part-time staff receive leave in proportion to the hours stated in their contract.",
     "Booking leave. Leave requests must be submitted through the HR portal at least two weeks before the first day of leave. Requests for more than 10 consecutive working days require approval from both your line manager and the department head, and should be made at least one month in advance. During the peak period from 15 December to 15 January, no more than two members of the same team may be on leave at the same time.",
@@ -60,60 +298,756 @@
     "Public holidays. Employees are not required to use their annual leave for official public holidays. Staff who are asked to work on a public holiday because of an operational need, such as a system upgrade or a client emergency, will receive a replacement day off, to be taken within 30 days.",
     "Sick leave during annual leave. If you fall ill while on annual leave, the days of illness may be changed to sick leave, provided that you send a medical certificate to HR within 48 hours of returning to work."
    ],
-   "questions":[
-    {"type":"tfng","q":"Staff on probation can take paid annual leave if their manager agrees.","a":"FALSE","why":"Employees on probation may take unpaid leave only."},
-    {"type":"tfng","q":"Part-time staff get the same number of leave days as full-time staff.","a":"FALSE","why":"Part-time staff receive leave in proportion to their contracted hours."},
-    {"type":"tfng","q":"The HR portal can be used from a mobile phone.","a":"NOT GIVEN","why":"The guide does not say what devices can access the portal."},
-    {"type":"gap","q":"A normal leave request must be made at least ______ before the leave starts. (TWO WORDS)","a":["two weeks","2 weeks"],"why":"Booking leave: at least two weeks before the first day of leave."},
-    {"type":"gap","q":"Leave of more than 10 working days must also be approved by the ______. (TWO WORDS)","a":["department head"],"why":"Booking leave: approval from both your line manager and the department head."},
-    {"type":"gap","q":"Carried-over days must be used by ______. (DATE)","a":["31 march","march 31","31st march","march 31st"],"why":"Carrying over leave: must be used by 31 March."},
-    {"type":"mcq","q":"What happens if you work on a public holiday because of a system upgrade?","options":["You get extra pay.","You get a replacement day off within 30 days.","You can carry the day into next year.","Nothing; it is part of the job."],"a":1,"why":"Public holidays: staff receive a replacement day off, to be taken within 30 days."},
-    {"type":"mcq","q":"To change annual leave days to sick leave, you must…","options":["call your manager on the first day of illness","send a medical certificate within 48 hours of returning","book the days again on the HR portal","get approval from the department head"],"a":1,"why":"Sick leave during annual leave: medical certificate to HR within 48 hours of returning."}
-   ]}
-],
-"listening": [
-  {"id":"l-p1","part":1,"title":"Part 1: Joining a sports club","scene":"A man phones a sports club to ask about membership. Questions 1–7: complete the form. Write ONE WORD AND/OR A NUMBER for each answer.","lines":[
-    {"who":"Receptionist","g":"f","text":"Good afternoon, Marina Sports Club, Sarah speaking. How can I help you?"},
-    {"who":"Caller","g":"m","text":"Hello. I'd like some information about joining the club, please."},
-    {"who":"Receptionist","g":"f","text":"Of course. Are you interested in individual or family membership?"},
-    {"who":"Caller","g":"m","text":"Family, I think. It's for me, my wife and our two children."},
-    {"who":"Receptionist","g":"f","text":"Lovely. Family membership is four hundred and fifty dirhams a month. That includes the pool, the gym and all group classes. Can I take your name?"},
-    {"who":"Caller","g":"m","text":"Yes, it's Daniel Ferreira."},
-    {"who":"Receptionist","g":"f","text":"Could you spell your surname for me?"},
-    {"who":"Caller","g":"m","text":"Sure. F, E, double R, E, I, R, A."},
-    {"who":"Receptionist","g":"f","text":"Thank you. And a contact number?"},
-    {"who":"Caller","g":"m","text":"It's oh five oh, seven three eight, two nine one six."},
-    {"who":"Receptionist","g":"f","text":"And which area do you live in?"},
-    {"who":"Caller","g":"m","text":"We're in Al Nahda. Actually, we were in Al Qusais until last month, but we've just moved."},
-    {"who":"Receptionist","g":"f","text":"Al Nahda, fine. Now, the children. Are they interested in any of our classes?"},
-    {"who":"Caller","g":"m","text":"My son would love to do swimming lessons, and my daughter has asked about tennis. Oh, and my wife wants to try yoga."},
-    {"who":"Receptionist","g":"f","text":"Yoga is on Tuesday and Thursday mornings. When would you like to start?"},
-    {"who":"Caller","g":"m","text":"Could we start on the first of next month? That's a Sunday, I think."},
-    {"who":"Receptionist","g":"f","text":"Yes, Sunday the first. Please bring a passport photo for each person when you come in. You don't need to bring a medical certificate unless you're over sixty."},
-    {"who":"Caller","g":"m","text":"Great. Thanks very much for your help."}
+   "questions": [
+    {
+     "type": "tfng",
+     "q": "Staff on probation can take paid annual leave if their manager agrees.",
+     "a": "FALSE",
+     "why": "Employees on probation may take unpaid leave only."
+    },
+    {
+     "type": "tfng",
+     "q": "Part-time staff get the same number of leave days as full-time staff.",
+     "a": "FALSE",
+     "why": "Part-time staff receive leave in proportion to their contracted hours."
+    },
+    {
+     "type": "tfng",
+     "q": "The HR portal can be used from a mobile phone.",
+     "a": "NOT GIVEN",
+     "why": "The guide does not say what devices can access the portal."
+    },
+    {
+     "type": "gap",
+     "q": "A normal leave request must be made at least ______ before the leave starts. (TWO WORDS)",
+     "a": [
+      "two weeks",
+      "2 weeks"
+     ],
+     "why": "Booking leave: at least two weeks before the first day of leave."
+    },
+    {
+     "type": "gap",
+     "q": "Leave of more than 10 working days must also be approved by the ______. (TWO WORDS)",
+     "a": [
+      "department head"
+     ],
+     "why": "Booking leave: approval from both your line manager and the department head."
+    },
+    {
+     "type": "gap",
+     "q": "Carried-over days must be used by ______. (DATE)",
+     "a": [
+      "31 march",
+      "march 31",
+      "31st march",
+      "march 31st"
+     ],
+     "why": "Carrying over leave: must be used by 31 March."
+    },
+    {
+     "type": "mcq",
+     "q": "What happens if you work on a public holiday because of a system upgrade?",
+     "options": [
+      "You get extra pay.",
+      "You get a replacement day off within 30 days.",
+      "You can carry the day into next year.",
+      "Nothing; it is part of the job."
+     ],
+     "a": 1,
+     "why": "Public holidays: staff receive a replacement day off, to be taken within 30 days."
+    },
+    {
+     "type": "mcq",
+     "q": "To change annual leave days to sick leave, you must…",
+     "options": [
+      "call your manager on the first day of illness",
+      "send a medical certificate within 48 hours of returning",
+      "book the days again on the HR portal",
+      "get approval from the department head"
+     ],
+     "a": 1,
+     "why": "Sick leave during annual leave: medical certificate to HR within 48 hours of returning."
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "l-p1",
+   "part": 1,
+   "title": "Part 1: Joining a sports club",
+   "scene": "A man phones a sports club to ask about membership. Questions 1–7: complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+   "lines": [
+    {
+     "who": "Receptionist",
+     "g": "f",
+     "text": "Good afternoon, Marina Sports Club, Sarah speaking. How can I help you?"
+    },
+    {
+     "who": "Caller",
+     "g": "m",
+     "text": "Hello. I'd like some information about joining the club, please."
+    },
+    {
+     "who": "Receptionist",
+     "g": "f",
+     "text": "Of course. Are you interested in individual or family membership?"
+    },
+    {
+     "who": "Caller",
+     "g": "m",
+     "text": "Family, I think. It's for me, my wife and our two children."
+    },
+    {
+     "who": "Receptionist",
+     "g": "f",
+     "text": "Lovely. Family membership is four hundred and fifty dirhams a month. That includes the pool, the gym and all group classes. Can I take your name?"
+    },
+    {
+     "who": "Caller",
+     "g": "m",
+     "text": "Yes, it's Daniel Ferreira."
+    },
+    {
+     "who": "Receptionist",
+     "g": "f",
+     "text": "Could you spell your surname for me?"
+    },
+    {
+     "who": "Caller",
+     "g": "m",
+     "text": "Sure. F, E, double R, E, I, R, A."
+    },
+    {
+     "who": "Receptionist",
+     "g": "f",
+     "text": "Thank you. And a contact number?"
+    },
+    {
+     "who": "Caller",
+     "g": "m",
+     "text": "It's oh five oh, seven three eight, two nine one six."
+    },
+    {
+     "who": "Receptionist",
+     "g": "f",
+     "text": "And which area do you live in?"
+    },
+    {
+     "who": "Caller",
+     "g": "m",
+     "text": "We're in Al Nahda. Actually, we were in Al Qusais until last month, but we've just moved."
+    },
+    {
+     "who": "Receptionist",
+     "g": "f",
+     "text": "Al Nahda, fine. Now, the children. Are they interested in any of our classes?"
+    },
+    {
+     "who": "Caller",
+     "g": "m",
+     "text": "My son would love to do swimming lessons, and my daughter has asked about tennis. Oh, and my wife wants to try yoga."
+    },
+    {
+     "who": "Receptionist",
+     "g": "f",
+     "text": "Yoga is on Tuesday and Thursday mornings. When would you like to start?"
+    },
+    {
+     "who": "Caller",
+     "g": "m",
+     "text": "Could we start on the first of next month? That's a Sunday, I think."
+    },
+    {
+     "who": "Receptionist",
+     "g": "f",
+     "text": "Yes, Sunday the first. Please bring a passport photo for each person when you come in. You don't need to bring a medical certificate unless you're over sixty."
+    },
+    {
+     "who": "Caller",
+     "g": "m",
+     "text": "Great. Thanks very much for your help."
+    }
    ],
-   "questions":[
-    {"type":"gap","q":"Monthly family fee: ______ dirhams","a":["450","four hundred and fifty","four hundred fifty"],"why":"\"Family membership is four hundred and fifty dirhams a month.\""},
-    {"type":"gap","q":"Surname: ______","a":["ferreira"],"why":"Spelled F-E-double R-E-I-R-A."},
-    {"type":"gap","q":"Phone number: ______","a":["0507382916","050 738 2916","050-738-2916","050 7382916"],"why":"\"oh five oh, seven three eight, two nine one six\" – 'oh' means zero."},
-    {"type":"gap","q":"Area: Al ______","a":["nahda"],"why":"Distractor: they WERE in Al Qusais but have just moved to Al Nahda."},
-    {"type":"gap","q":"Son's activity: ______ lessons","a":["swimming"],"why":"\"My son would love to do swimming lessons.\""},
-    {"type":"gap","q":"Start date: Sunday the ______ of next month","a":["1st","first","1"],"why":"\"Sunday the first.\""},
-    {"type":"gap","q":"Each person must bring a ______ photo","a":["passport"],"why":"\"Please bring a passport photo for each person.\" The medical certificate is only for people over sixty."}
-   ]},
-  {"id":"l-p4","part":4,"title":"Part 4: Lecture on urban heat islands","scene":"A lecturer talks about urban heat islands. Questions 1–6: complete the notes. Write NO MORE THAN TWO WORDS for each answer.","lines":[
-    {"who":"Lecturer","g":"m","text":"Good morning, everyone. Today I want to look at a phenomenon that affects almost every large city: the urban heat island. Put simply, this is when a city is noticeably warmer than the countryside around it. The difference is usually greatest at night, when it can reach as much as eight degrees Celsius."},
-    {"who":"Lecturer","g":"m","text":"So what causes it? The main factor is the materials we build with. Concrete and asphalt absorb heat during the day and release it slowly after sunset. A second cause is the lack of vegetation. Trees and plants cool the air through a process called evapotranspiration, in which water evaporates from their leaves. Fewer plants means less natural cooling. And finally, there's waste heat from vehicles, factories and, of course, air conditioners, which ironically make the street outside even hotter."},
-    {"who":"Lecturer","g":"m","text":"Why does this matter? Well, higher temperatures increase energy demand, because people run their air conditioning for longer. They also worsen air quality, as heat speeds up the chemical reactions that produce ground-level ozone. And most seriously, heat islands increase the risk of heat-related illness, particularly among elderly people."},
-    {"who":"Lecturer","g":"m","text":"Cities are responding in several ways. One of the simplest is the use of cool roofs, which are painted white or covered in reflective material so they absorb less sunlight. Another is planting more trees along streets, which provides shade as well as cooling. Some cities, Singapore for example, now require new buildings to include green walls or roof gardens. In the Gulf, architects are also rediscovering traditional ideas, such as narrow shaded streets and wind towers, which were designed to keep homes cool long before electricity arrived."}
+   "questions": [
+    {
+     "type": "gap",
+     "q": "Monthly family fee: ______ dirhams",
+     "a": [
+      "450",
+      "four hundred and fifty",
+      "four hundred fifty"
+     ],
+     "why": "\"Family membership is four hundred and fifty dirhams a month.\""
+    },
+    {
+     "type": "gap",
+     "q": "Surname: ______",
+     "a": [
+      "ferreira"
+     ],
+     "why": "Spelled F-E-double R-E-I-R-A."
+    },
+    {
+     "type": "gap",
+     "q": "Phone number: ______",
+     "a": [
+      "0507382916",
+      "050 738 2916",
+      "050-738-2916",
+      "050 7382916"
+     ],
+     "why": "\"oh five oh, seven three eight, two nine one six\" – 'oh' means zero."
+    },
+    {
+     "type": "gap",
+     "q": "Area: Al ______",
+     "a": [
+      "nahda"
+     ],
+     "why": "Distractor: they WERE in Al Qusais but have just moved to Al Nahda."
+    },
+    {
+     "type": "gap",
+     "q": "Son's activity: ______ lessons",
+     "a": [
+      "swimming"
+     ],
+     "why": "\"My son would love to do swimming lessons.\""
+    },
+    {
+     "type": "gap",
+     "q": "Start date: Sunday the ______ of next month",
+     "a": [
+      "1st",
+      "first",
+      "1"
+     ],
+     "why": "\"Sunday the first.\""
+    },
+    {
+     "type": "gap",
+     "q": "Each person must bring a ______ photo",
+     "a": [
+      "passport"
+     ],
+     "why": "\"Please bring a passport photo for each person.\" The medical certificate is only for people over sixty."
+    }
+   ]
+  },
+  {
+   "id": "l-p4",
+   "part": 4,
+   "title": "Part 4: Lecture on urban heat islands",
+   "scene": "A lecturer talks about urban heat islands. Questions 1–6: complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
+   "lines": [
+    {
+     "who": "Lecturer",
+     "g": "m",
+     "text": "Good morning, everyone. Today I want to look at a phenomenon that affects almost every large city: the urban heat island. Put simply, this is when a city is noticeably warmer than the countryside around it. The difference is usually greatest at night, when it can reach as much as eight degrees Celsius."
+    },
+    {
+     "who": "Lecturer",
+     "g": "m",
+     "text": "So what causes it? The main factor is the materials we build with. Concrete and asphalt absorb heat during the day and release it slowly after sunset. A second cause is the lack of vegetation. Trees and plants cool the air through a process called evapotranspiration, in which water evaporates from their leaves. Fewer plants means less natural cooling. And finally, there's waste heat from vehicles, factories and, of course, air conditioners, which ironically make the street outside even hotter."
+    },
+    {
+     "who": "Lecturer",
+     "g": "m",
+     "text": "Why does this matter? Well, higher temperatures increase energy demand, because people run their air conditioning for longer. They also worsen air quality, as heat speeds up the chemical reactions that produce ground-level ozone. And most seriously, heat islands increase the risk of heat-related illness, particularly among elderly people."
+    },
+    {
+     "who": "Lecturer",
+     "g": "m",
+     "text": "Cities are responding in several ways. One of the simplest is the use of cool roofs, which are painted white or covered in reflective material so they absorb less sunlight. Another is planting more trees along streets, which provides shade as well as cooling. Some cities, Singapore for example, now require new buildings to include green walls or roof gardens. In the Gulf, architects are also rediscovering traditional ideas, such as narrow shaded streets and wind towers, which were designed to keep homes cool long before electricity arrived."
+    }
    ],
-   "questions":[
-    {"type":"gap","q":"The temperature difference is greatest at ______.","a":["night","at night","nighttime","night time"],"why":"\"The difference is usually greatest at night.\""},
-    {"type":"gap","q":"Concrete and ______ absorb heat in the day.","a":["asphalt"],"why":"\"Concrete and asphalt absorb heat during the day.\""},
-    {"type":"gap","q":"Plants cool the air when water ______ from their leaves.","a":["evaporates"],"why":"\"Water evaporates from their leaves.\""},
-    {"type":"gap","q":"Heat worsens air quality by increasing ground-level ______.","a":["ozone"],"why":"\"…the chemical reactions that produce ground-level ozone.\""},
-    {"type":"gap","q":"Elderly people face a greater risk of heat-related ______.","a":["illness","illnesses"],"why":"\"…the risk of heat-related illness, particularly among elderly people.\""},
-    {"type":"gap","q":"Traditional Gulf designs include shaded streets and wind ______.","a":["towers"],"why":"\"…narrow shaded streets and wind towers.\""}
-   ]}
-]
+   "questions": [
+    {
+     "type": "gap",
+     "q": "The temperature difference is greatest at ______.",
+     "a": [
+      "night",
+      "at night",
+      "nighttime",
+      "night time"
+     ],
+     "why": "\"The difference is usually greatest at night.\""
+    },
+    {
+     "type": "gap",
+     "q": "Concrete and ______ absorb heat in the day.",
+     "a": [
+      "asphalt"
+     ],
+     "why": "\"Concrete and asphalt absorb heat during the day.\""
+    },
+    {
+     "type": "gap",
+     "q": "Plants cool the air when water ______ from their leaves.",
+     "a": [
+      "evaporates"
+     ],
+     "why": "\"Water evaporates from their leaves.\""
+    },
+    {
+     "type": "gap",
+     "q": "Heat worsens air quality by increasing ground-level ______.",
+     "a": [
+      "ozone"
+     ],
+     "why": "\"…the chemical reactions that produce ground-level ozone.\""
+    },
+    {
+     "type": "gap",
+     "q": "Elderly people face a greater risk of heat-related ______.",
+     "a": [
+      "illness",
+      "illnesses"
+     ],
+     "why": "\"…the risk of heat-related illness, particularly among elderly people.\""
+    },
+    {
+     "type": "gap",
+     "q": "Traditional Gulf designs include shaded streets and wind ______.",
+     "a": [
+      "towers"
+     ],
+     "why": "\"…narrow shaded streets and wind towers.\""
+    }
+   ]
+  }
+ ],
+ "guides": {
+  "writing": [
+   {
+    "h": "How Writing is marked",
+    "list": [
+     "60 minutes for both tasks. Task 1: at least 150 words (about 20 min). Task 2: at least 250 words (about 40 min).",
+     "Task 2 counts twice as much as Task 1, so never let Task 1 eat into your Task 2 time.",
+     "Each task gets 4 scores, 25% each: Task Achievement (Task 1) / Task Response (Task 2) · Coherence & Cohesion · Lexical Resource (vocabulary) · Grammatical Range & Accuracy.",
+     "Writing fewer than 150 / 250 words lowers your score. There is no penalty for writing more, but extra length usually adds mistakes, not marks. Aim for 160–190 (Task 1) and 260–300 (Task 2).",
+     "Write full sentences and paragraphs. No bullet points, no headings, no titles."
+    ]
+   },
+   {
+    "h": "What each criterion means in practice",
+    "list": [
+     "Task Response: answer EVERY part of the question, give a clear position that stays the same from introduction to conclusion, and develop each idea with explanation and an example.",
+     "Coherence & Cohesion: one main idea per paragraph, logical order, linking words used naturally (not at the start of every sentence), and clear referencing (this, these, such, it).",
+     "Lexical Resource: precise topic words, correct collocations (e.g. 'pose a threat', 'make a difference'), paraphrasing instead of repeating, correct spelling.",
+     "Grammatical Range & Accuracy: a mix of simple and complex sentences (although…, which…, if…, not only… but also…) with most sentences error-free. Accuracy matters more than showing off."
+    ]
+   },
+   {
+    "h": "Task 2: recognise the essay type first",
+    "list": [
+     "Opinion – 'To what extent do you agree or disagree?' / 'Do you agree?' → give your view clearly in the introduction, support it in 2 body paragraphs, repeat it in the conclusion.",
+     "Discussion – 'Discuss both views and give your own opinion.' → Body 1: view A. Body 2: view B. Your opinion in the introduction AND conclusion (or end of Body 2).",
+     "Advantages / disadvantages – 'Do the advantages outweigh the disadvantages?' → you must say which side is bigger. If it just asks 'What are the advantages and disadvantages?', cover both, no opinion needed.",
+     "Problem / solution or cause / solution – 'What problems does this cause? What can be done?' → Body 1: problems/causes. Body 2: matching solutions.",
+     "Two-part (direct) question – e.g. 'Why is this happening? Is it a positive or negative development?' → answer each question in its own body paragraph.",
+     "Underline every instruction word. Missing one part of the question is the most common reason for a low Task Response score."
+    ]
+   },
+   {
+    "h": "Task 2: the 4-paragraph structure (40 minutes)",
+    "list": [
+     "Minutes 0–5 – PLAN: decide your position, write 2 main ideas, and one example for each. Do not skip planning.",
+     "Introduction (40–60 words): 1) paraphrase the topic in your own words; 2) thesis = your answer / what the essay will do.",
+     "Body paragraph (90–110 words each), PEEL: Point (topic sentence) → Explain (why / how) → Example (specific, realistic) → Link back to the question.",
+     "Conclusion (30–50 words): restate your position with different words and summarise the two main reasons. No new ideas.",
+     "Last 3–5 minutes – CHECK: articles (a/the), plural -s, subject–verb agreement (people ARE, the number IS), tense, spelling, and that every part of the question is answered."
+    ]
+   },
+   {
+    "h": "Task 2: Band 7+ habits",
+    "list": [
+     "Paraphrase the question: 'Some people believe working from home benefits everyone' → 'It is often argued that remote work is advantageous for both staff and companies.'",
+     "Use concession: 'Admittedly, … However, …' shows you can weigh both sides.",
+     "Hedge instead of exaggerating: 'tends to', 'is likely to', 'in many cases' rather than 'always', 'everyone', 'never'.",
+     "Use formal style: no contractions (do not, not don't), no 'stuff', 'a lot of', 'kids' — use 'many', 'children'.",
+     "Do not memorise whole paragraphs or 'template' sentences unrelated to the topic; examiners are trained to spot them and they lower your score.",
+     "Do not copy long chunks of the question — copied words do not count towards your word count."
+    ]
+   },
+   {
+    "h": "Academic Task 1: charts, tables, maps, processes (20 minutes)",
+    "list": [
+     "Minutes 0–3: identify what is measured (units, %, years), the biggest trends, highest/lowest, and what to compare.",
+     "Paragraph 1 – Introduction: paraphrase the question in one sentence ('The line graph compares… between 2000 and 2020').",
+     "Paragraph 2 – Overview: 2–3 main features with NO numbers (e.g. 'Overall, all three rose, but the UAE grew fastest'). Without an overview, Task Achievement is limited to Band 5.",
+     "Paragraphs 3–4 – Details: group the data logically and support every point with accurate figures and comparisons.",
+     "Never give opinions or reasons ('because people liked…'). Describe only what the chart shows.",
+     "Tenses: past for past years; 'is predicted / projected to' for future years; present for a process or a map with no dates.",
+     "Process diagrams: use the passive and sequence words (first, next, once…, finally). Maps: describe what was built, removed, expanded or replaced."
+    ]
+   },
+   {
+    "h": "General Training Task 1: letters (20 minutes)",
+    "list": [
+     "Decide the tone from WHO you write to: formal (company, manager you don't know), semi-formal (landlord, colleague you know), informal (friend).",
+     "Opening: 'Dear Sir or Madam,' → close with 'Yours faithfully,'. 'Dear Mr Khan,' → 'Yours sincerely,'. 'Dear Ahmed,' → 'Best wishes,' or 'Take care,'.",
+     "Line 1: state the purpose ('I am writing to complain about…' / 'I'm writing to tell you…').",
+     "Write one paragraph for each of the 3 bullet points. Missing or barely answering a bullet lowers Task Achievement.",
+     "Invent realistic details: dates, names, amounts, what you already tried.",
+     "Do not write addresses. Sign with your name.",
+     "Informal letters may use contractions and phrasal verbs; formal letters should not."
+    ]
+   },
+   {
+    "h": "Final checklist before time is up",
+    "list": [
+     "Did I answer every part of the question (Task 2) / all 3 bullets (letter) / write an overview (Academic Task 1)?",
+     "Is my opinion clear and the same in the introduction and conclusion?",
+     "Does each body paragraph have one clear main idea with an explanation and an example?",
+     "Are there at least 150 / 250 words?",
+     "Have I checked a/the, plurals, verb agreement, tenses and spelling?"
+    ]
+   }
+  ],
+  "reading": [
+   {
+    "h": "Format and timing",
+    "list": [
+     "60 minutes, 40 questions, 3 sections. There is NO extra time to transfer answers on paper, so write answers directly on the answer sheet.",
+     "Academic: 3 long passages from books, journals and magazines. General Training: Section 1 = short everyday texts (adverts, notices), Section 2 = work-related texts, Section 3 = one longer general text.",
+     "Plan about 20 minutes per passage (General Training: roughly 15 – 20 – 25 minutes, because Section 3 is the hardest).",
+     "Every question is worth 1 mark and there is no penalty for wrong answers: never leave a blank."
+    ]
+   },
+   {
+    "h": "The 3 core skills",
+    "list": [
+     "Skim (2–3 minutes): read the title, the first sentence of each paragraph and any headings to understand what each paragraph is about. Do not try to understand every word.",
+     "Scan: search the text quickly for a specific name, number, date or keyword from the question, then read those sentences carefully.",
+     "Recognise paraphrase: the question almost never uses the same words as the text. 'More than half' = 'the majority'; 'rose' = 'increased'; 'not cheap' = 'expensive'."
+    ]
+   },
+   {
+    "h": "TRUE / FALSE / NOT GIVEN (facts) and YES / NO / NOT GIVEN (writer's views)",
+    "list": [
+     "TRUE / YES: the text says the same thing, in different words.",
+     "FALSE / NO: the text says the opposite or something that cannot both be true.",
+     "NOT GIVEN: the text does not say enough to decide. Don't use your own knowledge.",
+     "Watch small words that change meaning: all / some / most, always / sometimes, only, the first, more / less.",
+     "Answers follow the order of the text. If you cannot find question 5, find 4 and 6 first: 5 is between them.",
+     "On the answer sheet write exactly TRUE/FALSE/NOT GIVEN or YES/NO/NOT GIVEN as the instructions say. Mixing them up (YES for TRUE) is marked wrong."
+    ]
+   },
+   {
+    "h": "Matching headings",
+    "list": [
+     "Headings describe the MAIN idea of the whole paragraph, not a detail in one sentence.",
+     "Read the first and last sentences of the paragraph first; then check the middle if needed.",
+     "Beware of a heading that repeats a word from the paragraph; it is often a trap.",
+     "There are more headings than paragraphs. Cross off headings as you use them."
+    ]
+   },
+   {
+    "h": "Gap-fill: sentence, summary, note, table, diagram completion",
+    "list": [
+     "Read the word limit carefully: 'NO MORE THAN TWO WORDS' means 1 or 2 words; 'ONE WORD AND/OR A NUMBER' means e.g. '15 kilometres' is too long but '15' or 'kilometres' fits.",
+     "Copy words exactly from the text, with correct spelling. Wrong spelling = wrong answer.",
+     "Predict the grammar first: does the gap need a noun, a verb, an adjective, a number? Singular or plural?",
+     "Summary completion with a box of words: the answer comes from the box, not the text, and usually is a synonym.",
+     "Answers in gap-fill and completion questions usually follow the order of the text."
+    ]
+   },
+   {
+    "h": "Multiple choice and matching information",
+    "list": [
+     "Multiple choice: read the question stem, find the place in the text, then eliminate options. Wrong options often use words from the text but say something different.",
+     "Matching information ('Which paragraph contains…?'): these are NOT in order and one paragraph can be used more than once. Do them after the other questions, when you know the text better.",
+     "Matching features (people, dates, theories): scan for the names first, underline them, then read around each one."
+    ]
+   },
+   {
+    "h": "Band score guide (average marks out of 40)",
+    "list": [
+     "Academic Reading: 15 ≈ Band 5 · 23 ≈ Band 6 · 30 ≈ Band 7 · 35 ≈ Band 8.",
+     "General Training Reading: 15 ≈ Band 4 · 23 ≈ Band 5 · 30 ≈ Band 6 · 35 ≈ Band 7. (General Training needs more correct answers for the same band.)",
+     "The exact number varies slightly from one test version to another."
+    ]
+   }
+  ],
+  "listening": [
+   {
+    "h": "Format and timing",
+    "list": [
+     "About 30 minutes, 4 parts, 40 questions. The same test for Academic and General Training.",
+     "Part 1: conversation about an everyday situation (booking, enquiry) – usually form or note completion. Part 2: one speaker on an everyday topic (tour, facilities, a local event). Part 3: conversation in an education/training context (students and tutor). Part 4: a lecture on an academic topic – the hardest part.",
+     "You hear each recording ONCE only.",
+     "Paper test: you get 10 minutes at the end to transfer answers to the answer sheet. Computer test: you type answers as you go and get 2 minutes at the end to check."
+    ]
+   },
+   {
+    "h": "Before each part: use the reading time",
+    "list": [
+     "You get time to read the questions before each part. Use all of it: underline keywords and predict the answer type (name, number, date, noun, place).",
+     "Notice the word limit for each question group (e.g. 'ONE WORD AND/OR A NUMBER').",
+     "Look at the questions one or two ahead, so that if you miss an answer you can move on instead of getting lost."
+    ]
+   },
+   {
+    "h": "While listening",
+    "list": [
+     "Answers usually come in the same order as the questions (matching tasks may be the exception).",
+     "Listen for signposts: 'first of all', 'moving on to', 'the main reason', 'however', 'in conclusion'. They tell you which question is next.",
+     "Expect distractors: speakers often change their minds or correct themselves ('It's on Tuesday… oh no, sorry, Thursday'). The final information is the answer.",
+     "Multiple choice: the correct option is usually paraphrased; an option that repeats the exact words you heard is often a trap.",
+     "Map/plan labelling: find the starting point and follow directions words (opposite, next to, on your left, at the end of, in the corner).",
+     "If you miss one, guess and move on immediately. Don't lose the next three answers."
+    ]
+   },
+   {
+    "h": "Spelling, numbers and word limits (easy marks)",
+    "list": [
+     "Spelling must be correct, including names that are spelled out in Part 1. Practise the alphabet: letters like A/E/I, G/J, B/V/P, M/N are often confused.",
+     "Know how numbers are said: 'oh' = 0, 'double five' = 55, '15' vs '50' (fif-TEEN vs FIF-ty). Dates can be written 3 June or June 3.",
+     "Respect the word limit: if the limit is TWO WORDS, 'a large garden' (3 words) is wrong; write 'large garden'.",
+     "Check grammar: if the sentence says 'There are two ___', the answer must be plural.",
+     "Write answers in CAPITALS on the paper answer sheet if your handwriting isn't clear (capitals are accepted)."
+    ]
+   },
+   {
+    "h": "How to practise (daily)",
+    "list": [
+     "Do one part at a time under test conditions: read the questions, play once, no pausing.",
+     "Then check answers and listen again with the transcript, underlining where each answer was and what the paraphrase was.",
+     "Shadowing: play 2–3 sentences, pause, and repeat them out loud with the same rhythm. This improves listening AND speaking.",
+     "Listen to British, Australian, North American and other accents (BBC podcasts, TED talks, documentaries)."
+    ]
+   },
+   {
+    "h": "Band score guide (average marks out of 40)",
+    "list": [
+     "16 ≈ Band 5 · 23 ≈ Band 6 · 30 ≈ Band 7 · 35 ≈ Band 8.",
+     "The exact number varies slightly from one test version to another."
+    ]
+   }
+  ],
+  "speaking": [
+   {
+    "h": "Format",
+    "list": [
+     "11–14 minutes, face to face with an examiner (sometimes by video call at a test centre). It is recorded.",
+     "Part 1 (4–5 min): questions about you – work or study, hometown, home, hobbies, daily life.",
+     "Part 2 (3–4 min): you get a cue card, 1 minute to prepare (paper and pencil provided), then speak for 1–2 minutes. The examiner will stop you at 2 minutes and may ask 1–2 short follow-up questions.",
+     "Part 3 (4–5 min): a deeper discussion of more abstract ideas linked to the Part 2 topic.",
+     "Same test for Academic and General Training."
+    ]
+   },
+   {
+    "h": "How Speaking is marked (25% each)",
+    "list": [
+     "Fluency & Coherence: speaking at length without long pauses, using linking words, answers that are logically organised.",
+     "Lexical Resource: topic vocabulary, natural collocations and idioms used correctly, ability to paraphrase when you don't know a word.",
+     "Grammatical Range & Accuracy: a mix of tenses and complex sentences (if, although, which, used to, present perfect) with few errors.",
+     "Pronunciation: clear individual sounds, word stress, sentence stress, rhythm and intonation. Accent itself is not marked – being easy to understand is."
+    ]
+   },
+   {
+    "h": "Part 1: short, natural, extended",
+    "list": [
+     "Formula: Answer + Reason + Example/Detail (2–3 sentences, about 15–25 seconds).",
+     "'Do you like your job?' → 'Yes, I do, mostly because every day is different. For example, last week I…'",
+     "Avoid one-word answers and avoid speeches. Part 1 has many questions to cover.",
+     "Use the right tense: present simple for habits, present perfect for experience ('I've lived here since 2012'), 'used to' for past habits.",
+     "You may ask the examiner to repeat a question: 'Sorry, could you repeat that, please?'"
+    ]
+   },
+   {
+    "h": "Part 2: the 1-minute plan and 2-minute talk",
+    "list": [
+     "In the minute: write 3–5 KEYWORDS for each bullet point (not sentences). Add one past story/example and one feeling.",
+     "Start strongly: 'I'd like to talk about…' then follow the bullet points in order.",
+     "Use past tenses for past events and narrative linkers: 'At first…', 'After that…', 'Eventually…'.",
+     "Spend the most time on the last bullet ('explain why…'). That is where you show opinions, feelings and range.",
+     "Keep talking until the examiner stops you. If you finish early, add: a comparison with the past, what you'd do differently, or what you'd recommend to others.",
+     "Practise with the timer in the cue-card practice below: aim for at least 1 minute 45 seconds."
+    ]
+   },
+   {
+    "h": "Part 3: discussion and opinions",
+    "list": [
+     "Formula: Opinion → Reason → Example → Contrast/Consequence (4–5 sentences).",
+     "Talk about people and society in general, not only yourself: 'Many young people…', 'In my country…', 'Governments could…'.",
+     "Use speculation and hedging: 'I imagine…', 'It's likely that…', 'In the long run…', 'It depends on…'.",
+     "Compare past and present, or different groups: 'Compared with twenty years ago…', 'whereas older people…'.",
+     "It is fine to say 'That's an interesting question. I haven't thought about it before, but I suppose…' and then answer. You can ask the examiner to explain a question you don't understand."
+    ]
+   },
+   {
+    "h": "Pronunciation: what to practise",
+    "list": [
+     "Word stress: deVELopment, ecoNOMic, TECHnology, phoTOGraphy. Use the stress guides in the Lessons tab.",
+     "Sentence stress: stress the important words – 'I REALLY enjoy WORKING with PEOPLE.'",
+     "Chunking: pause between groups of words, not after every word.",
+     "Common issues for Urdu speakers: 'v' vs 'w' (very / west), 'th' (think / this), adding a vowel before 's' clusters ('ischool' → 'school'), and final consonants (worked = work-t).",
+     "Use Record me on the Dialogues and compare with the model voice. Shadow the model answers line by line."
+    ]
+   },
+   {
+    "h": "Mistakes that cost marks",
+    "list": [
+     "Memorised answers that sound recited. Learn ideas and phrases, not scripts.",
+     "Long silences. Use a filler phrase instead ('Let me think…', 'Well, the way I see it…').",
+     "Using very advanced words incorrectly. A simple word used correctly is better.",
+     "Asking 'Can I change the topic?' in Part 2. You can't, so prepare a few flexible stories (a person, a place, an object, an event, a skill) that fit many topics."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "part1": [
+   {
+    "topic": "Work or study",
+    "qs": [
+     "Do you work or are you a student?",
+     "What do you like most about your job?",
+     "Is there anything you would like to change about your job?",
+     "Do you plan to stay in the same field in the future?"
+    ]
+   },
+   {
+    "topic": "Home",
+    "qs": [
+     "Do you live in a house or a flat?",
+     "What is your favourite room, and why?",
+     "How long have you lived there?",
+     "Would you like to move to a different home in the future?"
+    ]
+   },
+   {
+    "topic": "Reading",
+    "qs": [
+     "Do you enjoy reading?",
+     "What kind of things do you usually read?",
+     "Did you read a lot as a child?",
+     "Do you prefer paper books or e-books?"
+    ]
+   },
+   {
+    "topic": "Mobile phones",
+    "qs": [
+     "How often do you use your phone?",
+     "What do you mainly use it for?",
+     "Have you ever tried to spend a day without your phone?",
+     "Do you think children should have phones?"
+    ]
+   },
+   {
+    "topic": "Weekends",
+    "qs": [
+     "What do you usually do at weekends?",
+     "Did you do anything special last weekend?",
+     "Do you prefer busy or relaxing weekends?",
+     "How were your weekends different when you were a child?"
+    ]
+   },
+   {
+    "topic": "Neighbours",
+    "qs": [
+     "Do you know your neighbours well?",
+     "How often do you see them?",
+     "What makes a good neighbour?",
+     "Is it important to have good neighbours?"
+    ]
+   }
+  ],
+  "cards": [
+   {
+    "topic": "Describe a time you helped someone.",
+    "points": [
+     "who you helped",
+     "when and where it happened",
+     "how you helped",
+     "and explain how you felt about it."
+    ]
+   },
+   {
+    "topic": "Describe a website or app you use often.",
+    "points": [
+     "what it is",
+     "how you found it",
+     "what you use it for",
+     "and explain why it is useful to you."
+    ]
+   },
+   {
+    "topic": "Describe a city you would like to visit.",
+    "points": [
+     "which city it is",
+     "how you know about it",
+     "what you would like to do there",
+     "and explain why you want to go there."
+    ]
+   },
+   {
+    "topic": "Describe a goal you hope to achieve in the future.",
+    "points": [
+     "what the goal is",
+     "when you decided on it",
+     "what you are doing to achieve it",
+     "and explain why it is important to you."
+    ]
+   },
+   {
+    "topic": "Describe a memorable journey you have made.",
+    "points": [
+     "where you went",
+     "how you travelled",
+     "who you were with",
+     "and explain why it was memorable."
+    ]
+   },
+   {
+    "topic": "Describe a book or video that taught you something.",
+    "points": [
+     "what it was",
+     "when you read or watched it",
+     "what you learned from it",
+     "and explain how it changed your thinking."
+    ]
+   },
+   {
+    "topic": "Describe a time when you had to make a difficult decision.",
+    "points": [
+     "what the decision was",
+     "when you made it",
+     "what options you had",
+     "and explain why it was difficult."
+    ]
+   },
+   {
+    "topic": "Describe a traditional festival or celebration in your country.",
+    "points": [
+     "what it is called",
+     "when it happens",
+     "what people do",
+     "and explain why it is important to people."
+    ]
+   },
+   {
+    "topic": "Describe a person you admire.",
+    "points": [
+     "who this person is",
+     "how you know about them",
+     "what they have done",
+     "and explain why you admire them."
+    ]
+   },
+   {
+    "topic": "Describe a piece of advice you received.",
+    "points": [
+     "who gave you the advice",
+     "what the advice was",
+     "whether you followed it",
+     "and explain how it helped you."
+    ]
+   }
+  ]
+ }
 }

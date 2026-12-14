@@ -4,6 +4,15 @@ Every version is saved as a GitHub release (tag). To go back to an older
 version: open **Releases**, pick the version, and restore its files (or ask
 Claude to roll back to that tag).
 
+## v2.7 – 14 Dec 2026
+- **Step-by-step guides** at the top of each IELTS skill (IELTS tab):
+  - **Writing**: how it's marked (the 4 criteria), the 5 Task 2 essay types and how to answer each, the 4-paragraph structure with timing, Band 7+ habits, Academic Task 1 (overview, grouping data, tenses, process and map language), General Training letters (tone, openings and closings, bullets), and a final checklist.
+  - **Reading**: format and timing, skimming/scanning/paraphrase, TRUE/FALSE/NOT GIVEN vs YES/NO/NOT GIVEN, matching headings, gap-fill and word limits, multiple choice and matching, band score guide.
+  - **Listening**: the 4 parts, using reading time, signposts and distractors, spelling/numbers/word limits, how to practise, band score guide.
+  - **Speaking**: format, the 4 marking criteria, methods for Part 1, Part 2 and Part 3, pronunciation tips for Urdu speakers, mistakes that cost marks.
+- New **Speaking** section in the IELTS tab: buttons to open every model-answer dialogue, a Part 1 question bank, and **Part 2 cue cards with real test timing** (1-minute preparation with notes, then a 2-minute talk that is recorded automatically so you can play it back).
+- Fix: the second English voice now uses a reliable British voice (the Australian voice was refused by the voice service).
+
 ## v2.6 – 14 Dec 2026
 - **New language: English (IELTS)** in the Language menu, for both **Academic** and **General Training**.
 - **Lessons** (vocabulary & phrases with Urdu): Band 6 – linking words, charts & trends (Academic Task 1), letters (General Training Task 1), opinions & arguments (Task 2), natural speaking phrases, work/study/technology. Band 7+ – cohesion & hedging, precise data language, environment, health, education & globalisation, cities & transport.

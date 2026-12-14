@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;700&family=Noto+Nastaliq+Urdu:wght@400;600&family=Reem+Kufi:wght@600&family=Manrope:wght@400;600;700&display=swap">
 <style>
-/* v2.6: English (IELTS Academic + General Training). v2.5: new topics. v2.4: offline updates only when you tap Update. v2.3: offline mode. v2.2: Arabic, German, French via the Language menu. Layout: one narrow column — header with progress tiles, sticky toolbar (level, unit, speed), five tabs (Lessons, Dialogues, Quiz, Speak, Search). Palm green + date brown on pale sand. v2.0 */
+/* v2.7: IELTS guides + speaking practice. v2.6: English (IELTS Academic + General Training). v2.5: new topics. v2.4: offline updates only when you tap Update. v2.3: offline mode. v2.2: Arabic, German, French via the Language menu. Layout: one narrow column — header with progress tiles, sticky toolbar (level, unit, speed), five tabs (Lessons, Dialogues, Quiz, Speak, Search). Palm green + date brown on pale sand. v2.0 */
 :root{
   --bg:#F2F4F1; --surface:#FFFFFF; --ink:#18231F; --muted:#5C6B65; --line:#DCE3DE;
   --accent:#0E6A57; --accent-soft:#E1EFEA; --date:#8E5226; --date-soft:#F5E9DF; --on-accent:#FFFFFF;
@@ -164,6 +164,12 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
 .qitem .why{font-size:13px;color:var(--muted)}
 .qitem.ok .why{color:var(--good)} .qitem.no .why{color:var(--bad)}
 .timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--date)}
+.guide{border-left:4px solid var(--accent)}
+.guide details[open] summary{margin-bottom:6px}
+.guide li{line-height:1.6}
+.cue{background:var(--date-soft);border-radius:10px;padding:12px 14px}
+.cue b{display:block;font-size:17px;margin-bottom:4px}
+.big-timer{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent)}
 .chart svg{width:100%;height:auto;max-width:640px}
 .chart text{fill:var(--muted);font-size:11px;font-family:var(--f-body)}
 .ov{display:grid;gap:10px}
@@ -307,8 +313,8 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
       <div class="row"><span class="lbl">My test</span>
         <span class="chips" id="iTest"><button data-v="academic" aria-pressed="true">Academic</button><button data-v="general" aria-pressed="false">General Training</button></span></div>
       <div class="row"><span class="lbl">Practise</span>
-        <span class="chips" id="iSec"><button data-v="overview" aria-pressed="true">Test guide</button><button data-v="writing" aria-pressed="false">Writing</button><button data-v="reading" aria-pressed="false">Reading</button><button data-v="listening" aria-pressed="false">Listening</button></span></div>
-      <p class="hint small">Speaking practice is in the <b>Dialogues</b> tab (Part 1, Part 2 cue cards, Part 3). Vocabulary and phrases are in <b>Lessons</b>. Use Level to switch between Band 6 and Band 7+.</p>
+        <span class="chips" id="iSec"><button data-v="overview" aria-pressed="true">Test guide</button><button data-v="writing" aria-pressed="false">Writing</button><button data-v="reading" aria-pressed="false">Reading</button><button data-v="listening" aria-pressed="false">Listening</button><button data-v="speaking" aria-pressed="false">Speaking</button></span></div>
+      <p class="hint small">Each skill starts with a <b>step-by-step guide</b> (how it's marked, how to attempt it, strategies, common mistakes), then practice. Model speaking answers are in <b>Dialogues</b>; vocabulary is in <b>Lessons</b> (Band 6 and Band 7+).</p>
     </div>
     <div class="ielts-sec" id="iBody"><p class="hint">Loading…</p></div>
   </section>
@@ -322,7 +328,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
 
   <footer>
     <span>On your phone, use "Add to Home Screen" to open this like an app. Car mode keeps playing with the screen locked.</span>
-    <span>Your progress is saved on this device. Version 2.6 · <a href="https://github.com/squreshi-sc/Yalla-Arabic/releases" target="_blank" rel="noopener" style="color:inherit">all versions</a></span>
+    <span>Your progress is saved on this device. Version 2.7 · <a href="https://github.com/squreshi-sc/Yalla-Arabic/releases" target="_blank" rel="noopener" style="color:inherit">all versions</a></span>
   </footer>
 </div>
 
@@ -1055,16 +1061,104 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
       "10 min: one Lesson (vocabulary) with Check me, or the car-mode track on your commute.",
       "15 min: one Dialogue in role-play. Answer out loud before you see the model, then Record me and compare.",
       "20 min: alternate days: a Writing task with the timer, or one Reading/Listening set. Send your essay to Claude for a band score.",
-      "Once a week: a full timed Writing Task 2 (40 min) and review the corrections."
+      "Once a week: a full timed Writing Task 2 (40 min) and review the corrections.",
+      "First time? Read the step-by-step guide at the top of Writing, Reading, Listening and Speaking."
     ]));
     g.append(plan); return [g];
+  }
+
+  function ieGuide(key, title){
+    const g = (IE.guides || {})[key]; if (!g) return [];
+    const box = el("div","box guide");
+    box.append(el("h3",null,title || "Step-by-step guide"));
+    g.forEach((sec, i) => { const d = ieDetails(sec.h, ieList(sec.list)); if (i === 0) d.open = true; box.append(d); });
+    return [box];
+  }
+  let ieRec = null;
+  function ieRecorder(maxSec){
+    const wrap = el("div","row"), rec = el("button",null,"Record my answer"), play = el("button",null,"Play my answer"), st = el("span","hint small");
+    play.hidden = true; let url = null;
+    rec.onclick = async () => {
+      if (ieRec){ ieRec.stop(); return; }
+      if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder){ st.textContent = "Recording isn't supported in this browser."; return; }
+      let stream; try { stream = await navigator.mediaDevices.getUserMedia({audio:true}); } catch(e){ st.textContent = "Microphone blocked. Allow the mic for this site."; return; }
+      stopClip(); track.pause();
+      const r = new MediaRecorder(stream), chunks = []; ieRec = r;
+      r.ondataavailable = e => chunks.push(e.data);
+      r.onstop = () => { stream.getTracks().forEach(t => t.stop()); ieRec = null; rec.textContent = "Record again"; if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(new Blob(chunks, {type: r.mimeType || "audio/webm"})); play.hidden = false; st.textContent = "Listen back: Was it fluent? Did you extend your ideas? Any long pauses?"; };
+      r.start(); rec.textContent = "Stop recording"; st.textContent = "Recording…";
+      setTimeout(() => { if (ieRec === r) r.stop(); }, (maxSec || 150) * 1000);
+    };
+    play.onclick = () => url && play && (stopClip(), play.classList.add("playing"), clip.src = url, clip.play().catch(()=>{}), clip.onended = () => play.classList.remove("playing"));
+    wrap.append(rec, play, st); wrap._stop = () => { if (ieRec) ieRec.stop(); };
+    return wrap;
+  }
+  function ieOpenDialogue(U){
+    level = lvOf(U); put("ya-level", level); fillLevels();
+    mode = "dialogue"; put(`ya-cur-${lang}-${level}-dialogue`, U.id);
+    fillUnits(); cur = U; $("#unitSel").value = U.id; render(); showTab("dialogue");
+    window.scrollTo({top:0, behavior:"smooth"});
+  }
+  function ieSpeaking(){
+    const out = [...ieGuide("speaking", "Speaking: step-by-step guide")];
+    const sp = IE.speaking || {};
+    // model answers
+    const mb = el("div","box"); mb.append(el("h3",null,"Model answers to practise (role-play, Check me, Record me)"));
+    const list = units.filter(U => langOf(U) === "en" && U.type === "dialogue");
+    ["Starter","Medium"].forEach(lv => {
+      const row = el("div","row"); row.append(el("span","lbl", lvLabel(lv, "en")));
+      list.filter(U => lvOf(U) === lv).forEach(U => { const b = el("button",null,U.title); b.onclick = () => ieOpenDialogue(U); row.append(b); });
+      mb.append(row);
+    });
+    out.push(mb);
+    // Part 1 bank
+    if (sp.part1){
+      const b1 = el("div","box"), qbox = el("div"), next = el("button","primary","New Part 1 topic");
+      let k = -1;
+      const show = () => { k = (k + 1) % sp.part1.length; const t = sp.part1[k]; qbox.replaceChildren(el("b",null,"Topic: " + t.topic), ieList(t.qs, true)); };
+      next.onclick = show; show();
+      b1.append(el("h3",null,"Part 1 practice"), el("p","hint small","Answer each question out loud in 2–3 sentences: answer + reason + example. Record yourself, then listen back."), qbox, el("div","row"), ieRecorder(120));
+      b1.children[3].append(next);
+      out.push(b1);
+    }
+    // Part 2 cue cards with timers
+    if (sp.cards){
+      const b2 = el("div","box"), cardBox = el("div","cue"), big = el("div","big-timer","1:00"), status = el("div","status"), notes = el("textarea"); notes.rows = 3; notes.placeholder = "Notes (keywords only) – like the paper you get in the test";
+      const startBtn = el("button","primary","Start: 1 min prepare → 2 min speak"), newBtn = el("button",null,"New cue card");
+      let ci = Math.floor(Math.random() * sp.cards.length), tmr = null;
+      const recUI = ieRecorder(130);
+      const showCard = () => { const c = sp.cards[ci]; cardBox.replaceChildren(el("b",null,c.topic), el("span","hint small","You should say:"), ieList(c.points)); notes.value = ""; big.textContent = "1:00"; status.textContent = ""; };
+      const stop = () => { if (tmr){ clearInterval(tmr); tmr = null; } startBtn.textContent = "Start: 1 min prepare → 2 min speak"; };
+      newBtn.onclick = () => { stop(); recUI._stop(); ci = (ci + 1) % sp.cards.length; showCard(); };
+      startBtn.onclick = () => {
+        if (tmr){ stop(); recUI._stop(); status.textContent = "Stopped."; return; }
+        let phase = "prep", left = 60; startBtn.textContent = "Stop";
+        status.textContent = "Prepare: write keywords for each point."; big.textContent = "1:00";
+        tmr = setInterval(() => {
+          left--; big.textContent = `${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`;
+          if (left > 0) return;
+          if (phase === "prep"){ phase = "talk"; left = 120; big.textContent = "2:00"; status.textContent = "Speak now. Keep going until the timer ends (aim for at least 1:45)."; recUI.firstChild.click(); }
+          else { stop(); big.textContent = "Time!"; status.textContent = "Thank you. That's the end of Part 2. Now play back your answer."; recUI._stop(); }
+        }, 1000);
+      };
+      showCard();
+      b2.append(el("h3",null,"Part 2 cue card practice (test timing)"), cardBox, big, status, notes, el("div","row"), recUI,
+        el("p","hint small","Then do Part 3 on the same topic: give opinions about people and society in general, with reasons and examples. See the Part 3 model dialogues above."));
+      b2.children[5].append(startBtn, newBtn);
+      out.push(b2);
+    }
+    return out;
   }
   function ieRender(){
     ieStopTimer();
     ieChips("#iTest", ieTest, v => { ieTest = v; put("ya-ielts-test", v); });
     ieChips("#iSec", ieSec, v => { ieSec = v; put("ya-ielts-sec", v); });
     if (!IE) return;
-    const nodes = ieSec === "writing" ? ieWriting() : ieSec === "reading" ? ieReading() : ieSec === "listening" ? ieListening() : ieOverview();
+    if (ieRec) ieRec.stop();
+    const nodes = ieSec === "writing" ? [...ieGuide("writing", "Writing: step-by-step guide"), ...ieWriting()]
+      : ieSec === "reading" ? [...ieGuide("reading", "Reading: step-by-step guide"), ...ieReading()]
+      : ieSec === "listening" ? [...ieGuide("listening", "Listening: step-by-step guide"), ...ieListening()]
+      : ieSec === "speaking" ? ieSpeaking() : ieOverview();
     $("#iBody").replaceChildren(...nodes);
   }
 

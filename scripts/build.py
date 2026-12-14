@@ -24,7 +24,7 @@ VOICES = {
     "ar": {"you": "ar-AE-HamdanNeural", "m": "ar-KW-FahedNeural", "f": "ar-AE-FatimaNeural"},
     "de": {"you": "de-DE-ConradNeural", "m": "de-DE-KillianNeural", "f": "de-DE-KatjaNeural"},
     "fr": {"you": "fr-FR-HenriNeural", "m": "fr-FR-RemyMultilingualNeural", "f": "fr-FR-DeniseNeural"},
-    "en": {"you": "en-GB-ThomasNeural", "m": "en-AU-WilliamNeural", "f": "en-GB-SoniaNeural"},
+    "en": {"you": "en-GB-ThomasNeural", "m": "en-GB-RyanNeural", "f": "en-GB-SoniaNeural"},
 }
 EN_VOICE = "en-GB-RyanNeural"
 UR_VOICE = "ur-PK-AsadNeural"
