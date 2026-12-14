@@ -1,4 +1,4 @@
-"""Build the Yalla Arabic site (Arabic, German, French).
+"""Build the Yalla Arabic site (Arabic, German, French, English for IELTS).
 
 Reads lessons/*.json and dialogues/*.json (each file holds one unit or a list
 of units), makes MP3 audio for every phrase or dialogue line (Arabic, slow
@@ -24,6 +24,7 @@ VOICES = {
     "ar": {"you": "ar-AE-HamdanNeural", "m": "ar-KW-FahedNeural", "f": "ar-AE-FatimaNeural"},
     "de": {"you": "de-DE-ConradNeural", "m": "de-DE-KillianNeural", "f": "de-DE-KatjaNeural"},
     "fr": {"you": "fr-FR-HenriNeural", "m": "fr-FR-RemyMultilingualNeural", "f": "fr-FR-DeniseNeural"},
+    "en": {"you": "en-GB-ThomasNeural", "m": "en-AU-WilliamNeural", "f": "en-GB-SoniaNeural"},
 }
 EN_VOICE = "en-GB-RyanNeural"
 UR_VOICE = "ur-PK-AsadNeural"
@@ -122,6 +123,31 @@ def dialogue_track(unit, lines, clips, out):
     concat(parts, out)
 
 
+def build_ielts():
+    """ielts/practice.json -> _site/ielts.json, with one MP3 per listening part.
+    Returns the audio files made, for offline.json."""
+    src = ROOT / "ielts" / "practice.json"
+    if not src.exists():
+        return []
+    data = json.loads(src.read_text(encoding="utf-8"))
+    files = []
+    for item in data.get("listening", []):
+        parts = [to_wav(make_clip("en", f"Part {item['part']}. {item['title'].split(': ', 1)[-1]}.", EN_VOICE)), silence(1.5)]
+        names = []
+        for ln in item["lines"]:
+            c = make_clip("en", ln["text"], VOICES["en"].get(ln.get("g"), VOICES["en"]["f"]))
+            parts += [to_wav(c), silence(0.6)]
+            names.append(c.name)
+        tag = hashlib.sha1("|".join(names).encode()).hexdigest()[:8]
+        out = SITE / "audio" / f"ielts-{item['id']}-{tag}.mp3"
+        concat(parts, out)
+        item["audio"] = f"audio/{out.name}"
+        files.append(item["audio"])
+        print(f"en IELTS listening {item['id']}: {len(item['lines'])} lines")
+    (SITE / "ielts.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    return files
+
+
 def load_units():
     units = []
     for folder, default_type in (("lessons", "lesson"), ("dialogues", "dialogue")):
@@ -177,8 +203,9 @@ def main():
         built.append(unit)
 
     order = {"Starter": 0, "Medium": 1, "Advanced": 2}
-    langs = {"ar": 0, "de": 1, "fr": 2}
+    langs = {"ar": 0, "de": 1, "fr": 2, "en": 3}
     built.sort(key=lambda u: (langs.get(u["lang"], 9), order.get(u["level"], 9), u["type"], u.get("day", 0), u["id"]))
+    ielts_files = build_ielts()
     (SITE / "lessons.json").write_text(json.dumps(built, ensure_ascii=False), encoding="utf-8")
     # offline.json: every audio file per language with its size, for the "Download for offline" button.
     # The version comes from the first "## vX.Y" heading in CHANGELOG.md.
@@ -190,6 +217,11 @@ def main():
             if f not in o["files"]:
                 size = (SITE / f).stat().st_size
                 o["files"].append(f); o["sizes"].append(size); o["bytes"] += size
+    if ielts_files and "en" in offline["langs"]:
+        o = offline["langs"]["en"]
+        for f in ielts_files:
+            size = (SITE / f).stat().st_size
+            o["files"].append(f); o["sizes"].append(size); o["bytes"] += size
     (SITE / "offline.json").write_text(json.dumps(offline), encoding="utf-8")
     for w in CACHE.glob("*.wav"):
         if not w.name.startswith("silence"):

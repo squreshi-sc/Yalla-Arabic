@@ -4,6 +4,14 @@ Every version is saved as a GitHub release (tag). To go back to an older
 version: open **Releases**, pick the version, and restore its files (or ask
 Claude to roll back to that tag).
 
+## v2.6 – 14 Dec 2026
+- **New language: English (IELTS)** in the Language menu, for both **Academic** and **General Training**.
+- **Lessons** (vocabulary & phrases with Urdu): Band 6 – linking words, charts & trends (Academic Task 1), letters (General Training Task 1), opinions & arguments (Task 2), natural speaking phrases, work/study/technology. Band 7+ – cohesion & hedging, precise data language, environment, health, education & globalisation, cities & transport.
+- **Dialogues = Speaking test practice**: Part 1 (work, hometown, free time, food, travel), Part 2 cue cards (a place, a skill, technology, a person) and Part 3 discussions, with model answers you can role-play, Check me and Record me. Check me and Record me now allow long answers (up to 2½ minutes).
+- New **IELTS tab**: choose Academic or General Training. Test guide and daily plan; **Writing** (Academic line graph, General Training complaint letter, two Task 2 essays) with plans, tips, Band 8 model answers, a timer, word counter, saved drafts and a "Get band score from Claude" button; **Reading** (Academic passage + General Training workplace text) with True/False/Not Given, multiple choice and gap-fill, auto-marked with explanations; **Listening** Part 1 and Part 4 with audio, auto-marked, plus transcript.
+- Speak tab in English mode: answer out loud and Claude gives a band estimate and corrections.
+- Model answers use example details about you – change them to your real experiences before the test.
+
 ## v2.5 – 4 Oct 2026
 - **New topics in all three languages** (Starter):
   - Arabic: Lesson 11 On the phone, Lesson 12 Pharmacy & clinic; Dialogue 7 At the pharmacy, Dialogue 8 Karak at the cafeteria.

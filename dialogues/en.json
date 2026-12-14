@@ -1,0 +1,56 @@
+[
+{"id":"en-d01","type":"dialogue","lang":"en","level":"Starter","day":1,"title":"Part 1: Work & hometown","scene":"Speaking Part 1 (4–5 minutes): short questions about you. Answer in 2–3 sentences: answer + reason + example.","lines":[
+{"who":"Examiner","g":"f","ar":"Good morning. Can you tell me your full name, please?"},
+{"who":"You","g":"you","ar":"Good morning. My name is Shakeel.","en":"Give your full name, then wait for the next question"},
+{"who":"Examiner","g":"f","ar":"Do you work or are you a student?"},
+{"who":"You","g":"you","ar":"I work. I'm an IT infrastructure engineer for a company in Dubai, so I look after servers, cloud systems and network security for our clients.","en":"Say what you do + one detail","roman":"I look after · for our clients"},
+{"who":"Examiner","g":"f","ar":"What do you like most about your job?"},
+{"who":"You","g":"you","ar":"I'd say the variety. Every day is different, and I really enjoy solving problems. For example, last month we moved a whole database to a new server without any downtime, which was very satisfying.","en":"Answer + reason + example","roman":"I'd say · for example · very satisfying"},
+{"who":"Examiner","g":"f","ar":"Where is your hometown?"},
+{"who":"You","g":"you","ar":"I'm originally from Rawalpindi in Pakistan, but I've been living in the UAE since 2012, so Ajman feels like my second home now.","en":"Use present perfect continuous: I've been living","roman":"originally from · I've been living · my second home"},
+{"who":"Examiner","g":"f","ar":"What do you like about living in Ajman?"},
+{"who":"You","g":"you","ar":"It's much quieter and more affordable than Dubai, and it's close to the beach. The only downside is the traffic when I commute to work in the morning.","en":"Two good points + one downside","roman":"more affordable · the only downside · commute"},
+{"who":"Examiner","g":"f","ar":"Would you like to live in another city in the future?"},
+{"who":"You","g":"you","ar":"Possibly. If I had the chance, I would like to live in Canada for a few years, mainly to gain international experience, but I'd probably miss the sunshine here.","en":"Use If + past, would…","roman":"if I had the chance · mainly to · I'd probably miss"}
+]},
+{"id":"en-d02","type":"dialogue","lang":"en","level":"Starter","day":2,"title":"Part 1: Free time & technology","scene":"Speaking Part 1: everyday topics. Don't give one-word answers; extend naturally.","lines":[
+{"who":"Examiner","g":"m","ar":"What do you usually do in your free time?"},
+{"who":"You","g":"you","ar":"These days I spend most of my free time learning languages. I'm studying Arabic at the moment, and at the weekend I like going to the beach with my family.","en":"Present simple for habits, continuous for now","roman":"these days · at the moment · at the weekend"},
+{"who":"Examiner","g":"m","ar":"Do you prefer spending time alone or with other people?"},
+{"who":"You","g":"you","ar":"It depends on my mood. After a busy week I need some time alone to recharge, but generally I'm quite a sociable person, so I enjoy meeting friends for dinner.","en":"Use 'it depends' and give both sides","roman":"it depends on · recharge · quite a sociable person"},
+{"who":"Examiner","g":"m","ar":"How often do you use your phone?"},
+{"who":"You","g":"you","ar":"To be honest, far too often! I use it for work emails, banking and news, so I probably check it every few minutes. I'm trying to cut down in the evenings.","en":"Be honest and natural","roman":"far too often · cut down"},
+{"who":"Examiner","g":"m","ar":"Has technology changed the way you relax?"},
+{"who":"You","g":"you","ar":"Definitely. When I was younger, I used to read newspapers and play cricket outside, whereas now I tend to watch videos or listen to podcasts on my phone.","en":"Compare past and present: used to … now I tend to …","roman":"I used to · whereas · I tend to"},
+{"who":"Examiner","g":"m","ar":"Is there a new hobby you would like to try?"},
+{"who":"You","g":"you","ar":"Yes, I'd love to try scuba diving. The UAE has some amazing coral reefs, especially in Fujairah, so it's something I'd like to do next year.","en":"Future wish + reason","roman":"I'd love to · especially · something I'd like to do"}
+]},
+{"id":"en-d03","type":"dialogue","lang":"en","level":"Starter","day":3,"title":"Part 1: Food & daily routine","scene":"Speaking Part 1. Use a range of tenses and a few topic words.","lines":[
+{"who":"Examiner","g":"f","ar":"What kind of food do you like?"},
+{"who":"You","g":"you","ar":"I'm a big fan of Pakistani food, especially biryani and chicken karahi. I also enjoy Lebanese food like grilled meat and hummus because it's healthy and full of flavour.","en":"Name foods + reason","roman":"a big fan of · especially · full of flavour"},
+{"who":"Examiner","g":"f","ar":"Do you often cook at home?"},
+{"who":"You","g":"you","ar":"Not as often as I should. On weekdays I usually eat something quick, but on Fridays I try to cook a proper meal for the whole family.","en":"Frequency words: usually, often, rarely","roman":"not as often as I should · a proper meal"},
+{"who":"Examiner","g":"f","ar":"What is your daily routine like?"},
+{"who":"You","g":"you","ar":"I'm an early riser, so I get up at about six, have breakfast and drive to the office. My working day is pretty busy, and I normally get home around seven in the evening.","en":"Describe the routine in order","roman":"an early riser · pretty busy · get home"},
+{"who":"Examiner","g":"f","ar":"Would you like to change anything about your routine?"},
+{"who":"You","g":"you","ar":"I wish I had more time to exercise. If I didn't have such a long commute, I would definitely go to the gym before work.","en":"I wish + past; If + didn't, would","roman":"I wish I had · if I didn't have · I would definitely"}
+]},
+{"id":"en-d04","type":"dialogue","lang":"en","level":"Starter","day":4,"title":"Part 1: Travel & weather","scene":"Speaking Part 1. Short, natural answers with a reason.","lines":[
+{"who":"Examiner","g":"m","ar":"Do you enjoy travelling?"},
+{"who":"You","g":"you","ar":"Yes, very much. Travelling lets me experience different cultures and try new food. The last trip I took was to Georgia, and the mountains there were breathtaking.","en":"Past simple for a recent trip","roman":"lets me experience · breathtaking"},
+{"who":"Examiner","g":"m","ar":"Do you prefer travelling by plane or by car?"},
+{"who":"You","g":"you","ar":"For long distances I prefer flying because it saves time, but for short trips, like going to Abu Dhabi, driving is more convenient because I can stop wherever I want.","en":"Compare two options","roman":"for long distances · more convenient · wherever"},
+{"who":"Examiner","g":"m","ar":"What's the weather like where you live?"},
+{"who":"You","g":"you","ar":"It's extremely hot and humid in summer, often above forty-five degrees, but the winters are mild and pleasant, which is the best time to be outdoors.","en":"Weather words: humid, mild, pleasant","roman":"extremely hot and humid · mild and pleasant"},
+{"who":"Examiner","g":"m","ar":"Does the weather affect your mood?"},
+{"who":"You","g":"you","ar":"I think it does. In the summer I feel a bit trapped indoors, whereas in winter I'm much more active and cheerful.","en":"Contrast with 'whereas'","roman":"I feel a bit trapped · whereas · cheerful"}
+]},
+{"id":"en-d05","type":"dialogue","lang":"en","level":"Starter","day":5,"title":"Part 2 starter: A place you like to visit","scene":"Cue card: Describe a place you like to visit. You should say: where it is, how often you go there, what you do there, and explain why you like it. (1 minute to prepare, speak for 1–2 minutes.)","lines":[
+{"who":"Examiner","g":"f","ar":"Now I'm going to give you a topic, and I'd like you to talk about it for one to two minutes. Describe a place you like to visit. You have one minute to prepare. All right? Please begin."},
+{"who":"You","g":"you","ar":"I'd like to talk about Hatta, which is a mountain town about two hours' drive from where I live. I go there maybe three or four times a year, usually in winter when the weather is cooler. There's a beautiful dam surrounded by mountains, and the water is a bright green colour.","en":"Points 1 and 2: where + how often","roman":"I'd like to talk about · surrounded by"},
+{"who":"You","g":"you","ar":"When I'm there, I normally rent a kayak on the lake with my family, and then we have a picnic or a barbecue. Sometimes we also go hiking on the trails, which can be quite challenging but the views are worth it.","en":"Point 3: what you do","roman":"I normally · quite challenging · worth it"},
+{"who":"You","g":"you","ar":"The main reason I like it is that it's a complete change from city life. There's no traffic, no noise and no work emails, so I come back feeling refreshed. It reminds me a little of the hills near Murree in Pakistan, where I used to go as a child.","en":"Point 4: explain why (the most important part)","roman":"the main reason · a complete change · it reminds me of"},
+{"who":"Examiner","g":"f","ar":"Thank you. Would you recommend this place to tourists?"},
+{"who":"You","g":"you","ar":"Absolutely, especially to anyone who thinks the UAE is only about shopping malls and skyscrapers.","en":"Short follow-up answer","roman":"absolutely · especially to anyone who"}
+]}
+]

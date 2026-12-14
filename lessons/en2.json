@@ -1,0 +1,74 @@
+[
+{"id":"en2-l01","type":"lesson","lang":"en","level":"Medium","day":1,"title":"Band 7+ cohesion & hedging","phrases":[
+{"ar":"Admittedly, remote work has some drawbacks.","roman":"ad-MIT-id-lee","en":"admittedly = I accept this point (before arguing against it)","ur":"یہ ماننا پڑے گا کہ","note":"Concession is a Band 7+ skill: accept the other side, then answer it."},
+{"ar":"Nevertheless, the benefits are far more significant.","roman":"nev-er-thuh-LES","en":"nevertheless = despite this","ur":"اس کے باوجود"},
+{"ar":"This trend is likely to continue in the coming decade.","roman":"LIKE-lee","en":"likely to = probably will (hedging)","ur":"امکان ہے کہ","note":"Hedging = not being too absolute. Avoid 'always', 'never', 'everyone'."},
+{"ar":"It could be argued that exams do not measure real ability.","roman":"it kud bee AR-gyood","en":"Presenting an idea carefully","ur":"یہ دلیل دی جا سکتی ہے کہ"},
+{"ar":"Not only does tourism create jobs, but it also funds conservation.","roman":"not ONE-lee duz","en":"Inversion: not only … but also","ur":"نہ صرف … بلکہ","note":"Notice the word order: Not only DOES tourism create…"},
+{"ar":"Whereas older people prefer newspapers, the young rely on social media.","roman":"wair-AZ","en":"whereas = while on the other hand (contrast in one sentence)","ur":"جبکہ"},
+{"ar":"This, in turn, leads to higher living costs.","roman":"in TURN","en":"in turn = as the next result in a chain","ur":"اس کے نتیجے میں آگے","note":"Great for cause-and-effect chains in Task 2."},
+{"ar":"A case in point is Singapore's public transport system.","roman":"uh KAYS in POYNT","en":"a case in point = a good example","ur":"اس کی بہترین مثال"},
+{"ar":"Given these factors, stricter laws seem justified.","roman":"GIV-un","en":"given = considering","ur":"ان عوامل کو مدنظر رکھتے ہوئے"},
+{"ar":"On balance, I would argue that the advantages prevail.","roman":"on BAL-uns","en":"on balance = after considering both sides","ur":"مجموعی جائزے کے بعد","note":"Strong conclusion starter for discussion essays."}
+]},
+{"id":"en2-l02","type":"lesson","lang":"en","level":"Medium","day":2,"title":"Precise data & comparisons (Task 1)","phrases":[
+{"ar":"The figure for China was roughly double that of India.","roman":"ROF-lee DUB-ul","en":"roughly double = about 2 times","ur":"تقریباً دوگنا"},
+{"ar":"Just under a third of respondents chose public transport.","roman":"just UN-der uh THURD","en":"just under a third = about 32%","ur":"ایک تہائی سے تھوڑا کم","note":"Mix percentages with fractions: a quarter, nearly half, two-thirds."},
+{"ar":"The proportion of renewable energy tripled over the period.","roman":"pruh-POR-shun · TRIP-uld","en":"tripled = became 3 times bigger","ur":"تین گنا ہو گیا"},
+{"ar":"Spending on healthcare climbed to a high of 12 billion dollars.","roman":"KLIMD to uh HIGH","en":"climbed to a high of = rose to its top value","ur":"بڑھ کر بلند ترین سطح تک پہنچا"},
+{"ar":"The gap between the two cities narrowed considerably.","roman":"NAR-ohd kun-SID-er-uh-blee","en":"the gap narrowed = the difference became smaller","ur":"فرق کافی کم ہو گیا"},
+{"ar":"Exports overtook imports in 2018.","roman":"oh-ver-TOOK","en":"overtook = went higher than (another line)","ur":"سے آگے نکل گئے"},
+{"ar":"The vast majority of students lived on campus.","roman":"thuh VAAST muh-JOR-i-tee","en":"the vast majority = most (over 80%)","ur":"بہت بڑی اکثریت"},
+{"ar":"Only a small minority, around five percent, cycled to work.","roman":"my-NOR-i-tee","en":"a small minority = very few","ur":"ایک چھوٹی اقلیت"},
+{"ar":"In the process, the raw materials are first washed and then crushed.","roman":"PROH-ses · is FURST wosht","en":"Process diagrams: use the passive voice","ur":"اس عمل میں خام مال کو پہلے دھویا اور پھر کچلا جاتا ہے","note":"Process & maps: 'is collected', 'was replaced', 'has been built'."},
+{"ar":"The old car park was replaced by a shopping centre.","roman":"ri-PLAYST by","en":"Maps: describing changes over time","ur":"پرانی پارکنگ کی جگہ شاپنگ سینٹر بنا دیا گیا"}
+]},
+{"id":"en2-l03","type":"lesson","lang":"en","level":"Medium","day":3,"title":"Topic: environment & climate","phrases":[
+{"ar":"Burning fossil fuels is the main cause of global warming.","roman":"FOS-ul FYOO-ulz","en":"fossil fuels = coal, oil, gas","ur":"معدنی ایندھن"},
+{"ar":"We must reduce our carbon footprint.","roman":"KAR-bun FOOT-print","en":"carbon footprint = the CO₂ a person or company produces","ur":"کاربن کا اخراج"},
+{"ar":"Governments should invest in renewable energy such as solar power.","roman":"ri-NYOO-uh-bul","en":"renewable energy = energy that never runs out (sun, wind)","ur":"قابل تجدید توانائی","note":"Your own example: solar panels in Pakistan to cut electricity bills."},
+{"ar":"Deforestation threatens many endangered species.","roman":"dee-for-is-TAY-shun · in-DAYN-jerd","en":"cutting down forests; animals at risk of disappearing","ur":"جنگلات کی کٹائی · خطرے سے دوچار انواع"},
+{"ar":"Plastic waste is polluting our oceans.","roman":"puh-LOO-ting","en":"polluting = making dirty and harmful","ur":"آلودہ کر رہا ہے"},
+{"ar":"Rising sea levels pose a serious threat to coastal cities.","roman":"pohz uh THRET","en":"pose a threat = be a danger","ur":"سنگین خطرہ ہیں"},
+{"ar":"Water scarcity is a growing problem in the Middle East.","roman":"SKAIR-si-tee","en":"scarcity = not enough of something","ur":"پانی کی قلت"},
+{"ar":"Individuals can make a difference by recycling and using less energy.","roman":"make uh DIF-runs","en":"make a difference = have a real effect","ur":"فرق ڈال سکتے ہیں"},
+{"ar":"Environmental protection requires international cooperation.","roman":"koh-op-uh-RAY-shun","en":"cooperation = working together","ur":"بین الاقوامی تعاون"},
+{"ar":"Sustainable development meets today's needs without harming the future.","roman":"suh-STAY-nuh-bul","en":"sustainable = can continue without damaging nature","ur":"پائیدار ترقی"}
+]},
+{"id":"en2-l04","type":"lesson","lang":"en","level":"Medium","day":4,"title":"Topic: health & society","phrases":[
+{"ar":"A sedentary lifestyle increases the risk of heart disease.","roman":"SED-un-tree","en":"sedentary = sitting a lot, little exercise","ur":"بیٹھے رہنے والا طرز زندگی"},
+{"ar":"Obesity rates have risen sharply among children.","roman":"oh-BEE-si-tee","en":"obesity = being very overweight","ur":"موٹاپا"},
+{"ar":"Preventive healthcare is cheaper than treatment.","roman":"pri-VEN-tiv","en":"preventive = stopping illness before it starts","ur":"احتیاطی صحت کی دیکھ بھال"},
+{"ar":"Junk food should be taxed more heavily.","roman":"JUNK food","en":"junk food = unhealthy fast food","ur":"غیر صحت بخش کھانا"},
+{"ar":"Long working hours can lead to stress and burnout.","roman":"BURN-owt","en":"burnout = extreme tiredness from too much work","ur":"شدید تھکاوٹ / ذہنی تھکن"},
+{"ar":"The population is ageing, which puts pressure on hospitals.","roman":"AY-jing","en":"an ageing population = more old people","ur":"بزرگ ہوتی آبادی"},
+{"ar":"Access to clean water is a basic human right.","roman":"AK-ses to","en":"access to = ability to get or use","ur":"تک رسائی"},
+{"ar":"Public awareness campaigns can change people's habits.","roman":"uh-WAIR-nis","en":"awareness campaign = informing the public","ur":"عوامی آگاہی مہم"},
+{"ar":"Regular exercise improves both physical and mental health.","roman":"FIZ-i-kul · MEN-tul","en":"body and mind health","ur":"جسمانی اور ذہنی صحت"},
+{"ar":"The government should subsidise gym memberships.","roman":"SUB-si-dize","en":"subsidise = pay part of the cost","ur":"سبسڈی دینا / جزوی خرچ اٹھانا"}
+]},
+{"id":"en2-l05","type":"lesson","lang":"en","level":"Medium","day":5,"title":"Topic: education & globalisation","phrases":[
+{"ar":"Critical thinking is more valuable than memorising facts.","roman":"KRIT-i-kul THINK-ing","en":"thinking carefully and questioning ideas","ur":"تنقیدی سوچ","note":"Good contrast with rote learning (رٹا)."},
+{"ar":"Rote learning is still common in many schools.","roman":"ROHT LUR-ning","en":"rote learning = learning by repeating, without understanding","ur":"رٹا لگانا"},
+{"ar":"Vocational training prepares students for specific jobs.","roman":"voh-KAY-shun-ul","en":"vocational = practical job skills (e.g. electrician)","ur":"پیشہ ورانہ تربیت"},
+{"ar":"Lifelong learning is essential in a fast-changing economy.","roman":"LIFE-long","en":"learning throughout your whole life","ur":"عمر بھر سیکھنا"},
+{"ar":"The brain drain is a serious problem for developing countries.","roman":"thuh BRAYN drayn","en":"brain drain = skilled people moving abroad","ur":"ذہین افراد کا ملک چھوڑنا"},
+{"ar":"Globalisation has made the world more interconnected.","roman":"gloh-bul-i-ZAY-shun","en":"countries linked by trade, travel and technology","ur":"عالمگیریت"},
+{"ar":"Multinational companies can bring investment and jobs.","roman":"mul-tee-NASH-un-ul","en":"companies operating in many countries","ur":"کثیر القومی کمپنیاں"},
+{"ar":"Some fear that local cultures are losing their identity.","roman":"eye-DEN-ti-tee","en":"identity = what makes something special and different","ur":"شناخت"},
+{"ar":"Learning a second language broadens your horizons.","roman":"BRAW-dunz yor huh-RY-zunz","en":"broadens your horizons = opens your mind","ur":"سوچ کو وسیع کرتا ہے","note":"Personal example: you learn Arabic, German and French!"},
+{"ar":"Tuition fees should be affordable for all students.","roman":"tyoo-ISH-un feez","en":"tuition fees = money paid for courses","ur":"تعلیمی فیس"}
+]},
+{"id":"en2-l06","type":"lesson","lang":"en","level":"Medium","day":6,"title":"Topic: cities, transport & housing","phrases":[
+{"ar":"Rapid urbanisation has caused a housing shortage.","roman":"ur-bun-eye-ZAY-shun","en":"urbanisation = people moving to cities","ur":"تیزی سے شہری آبادی میں اضافہ"},
+{"ar":"Traffic congestion wastes millions of working hours.","roman":"kun-JES-chun","en":"congestion = too much traffic","ur":"ٹریفک کا ہجوم"},
+{"ar":"An efficient metro system can reduce reliance on cars.","roman":"ri-LY-uns on","en":"reliance on = depending on","ur":"گاڑیوں پر انحصار کم کرنا"},
+{"ar":"Rents in city centres have become unaffordable.","roman":"un-uh-FOR-duh-bul","en":"too expensive for normal people","ur":"ناقابل برداشت حد تک مہنگا"},
+{"ar":"Many people commute long distances to work.","roman":"kuh-MYOOT","en":"commute = travel daily between home and work","ur":"روزانہ کام کے لیے سفر کرنا","note":"Your example: Ajman to Dubai every day."},
+{"ar":"Green spaces improve residents' quality of life.","roman":"KWOL-i-tee uv LIFE","en":"parks and gardens in a city","ur":"سبز علاقے · معیار زندگی"},
+{"ar":"Infrastructure has not kept pace with population growth.","roman":"IN-fruh-struk-cher","en":"kept pace with = grown as fast as","ur":"بنیادی ڈھانچہ آبادی کے ساتھ نہیں بڑھ سکا"},
+{"ar":"Remote work could ease pressure on public transport.","roman":"EEZ PRESH-er","en":"ease pressure = make less crowded or stressed","ur":"دباؤ کم کرنا"},
+{"ar":"Rural areas often lack basic services.","roman":"ROOR-ul","en":"rural = countryside, villages","ur":"دیہی علاقے"},
+{"ar":"Smart cities use data to manage traffic and energy.","roman":"SMART SIT-eez","en":"cities using technology and sensors","ur":"اسمارٹ شہر"}
+]}
+]

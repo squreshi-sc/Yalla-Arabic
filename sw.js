@@ -3,7 +3,7 @@
    - Audio: saved copy first. Audio file names contain a hash, so a saved file never goes stale.
    - Audio range requests (seeking, car mode) are answered from the saved copy with 206 responses. */
 const SHELL = "ya-shell-v1", AUDIO = "ya-audio-v1", FONTS = "ya-fonts-v1";
-const SHELL_FILES = ["./", "index.html", "lessons.json", "offline.json", "manifest.webmanifest", "icon.svg"];
+const SHELL_FILES = ["./", "index.html", "lessons.json", "ielts.json", "offline.json", "manifest.webmanifest", "icon.svg"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).catch(() => {}).then(() => self.skipWaiting()));

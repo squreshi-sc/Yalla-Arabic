@@ -1,0 +1,74 @@
+[
+{"id":"en-l01","type":"lesson","lang":"en","level":"Starter","day":1,"title":"Linking words & signposting","phrases":[
+{"ar":"Firstly, many people now work from home.","roman":"FIRST-lee","en":"firstly = to introduce your first point","ur":"سب سے پہلے","note":"Writing + Speaking. Then use: Secondly, … Finally, …"},
+{"ar":"In addition, online meetings save a lot of time.","roman":"in uh-DISH-un","en":"in addition = also, adding another point","ur":"اس کے علاوہ","note":"Formal. In speaking, 'also' or 'on top of that' sounds natural."},
+{"ar":"However, some workers feel lonely and isolated.","roman":"how-EV-er","en":"however = but (showing contrast)","ur":"تاہم / لیکن","note":"Put a comma after it at the start of a sentence."},
+{"ar":"On the other hand, commuting costs both time and money.","roman":"on thee UH-ther hand","en":"on the other hand = looking at the opposite side","ur":"دوسری طرف","note":"Use it to compare two sides of one topic."},
+{"ar":"As a result, traffic in the city has decreased.","roman":"az uh ri-ZULT","en":"as a result = because of this (effect)","ur":"نتیجتاً","note":"Shows cause → effect. Also: therefore, consequently."},
+{"ar":"For example, my company allows two remote days a week.","roman":"for ig-ZAAM-pul","en":"for example = giving an example","ur":"مثال کے طور پر","note":"Examiners reward ideas that are supported with examples."},
+{"ar":"Although technology helps us, it can also be distracting.","roman":"awl-THOH","en":"although = even though (contrast in one sentence)","ur":"اگرچہ","note":"No 'but' after although. ✗ Although…, but… ✓ Although…, …"},
+{"ar":"This is because employers want to cut their office costs.","roman":"this iz bi-KOZ","en":"this is because = giving the reason","ur":"اس کی وجہ یہ ہے کہ"},
+{"ar":"Overall, the advantages outweigh the disadvantages.","roman":"oh-ver-AWL","en":"overall = in general (summary)","ur":"مجموعی طور پر","note":"Academic Task 1: start your overview with 'Overall,'."},
+{"ar":"In conclusion, I believe remote work is here to stay.","roman":"in kun-KLOO-zhun","en":"in conclusion = to finish your essay","ur":"آخر میں / نتیجہ یہ کہ","note":"Task 2 only. Don't use it in speaking, it sounds too formal."}
+]},
+{"id":"en-l02","type":"lesson","lang":"en","level":"Starter","day":2,"title":"Charts & trends (Academic Task 1)","phrases":[
+{"ar":"The line graph shows the number of visitors to Dubai between 2010 and 2020.","roman":"the line graf SHOHZ","en":"Opening sentence: paraphrase the question","ur":"لائن گراف ظاہر کرتا ہے","note":"Never copy the question. Change 'illustrates' → 'shows', 'number of' → 'how many'."},
+{"ar":"The figure rose steadily from 8 million to 16 million.","roman":"ROHZ STED-i-lee","en":"rose steadily = went up at a constant rate","ur":"مسلسل بڑھا","note":"rise – rose – risen. Also: increased, climbed, grew."},
+{"ar":"Sales fell sharply in 2020.","roman":"fel SHARP-lee","en":"fell sharply = went down quickly and a lot","ur":"تیزی سے گرا","note":"fall – fell – fallen. Also: dropped, declined, plunged."},
+{"ar":"There was a slight decrease in the number of students.","roman":"SLITE DEE-krees","en":"a slight decrease = a small fall (noun form)","ur":"معمولی کمی","note":"Noun stress: an IN-crease / a DE-crease. Verb: to in-CREASE."},
+{"ar":"Prices remained stable at around 50 dirhams.","roman":"ri-MAYND STAY-bul","en":"remained stable = did not change","ur":"مستحکم رہا","note":"Also: levelled off, stayed the same, plateaued."},
+{"ar":"The percentage fluctuated between 20 and 30 percent.","roman":"FLUK-choo-ay-tid","en":"fluctuated = went up and down","ur":"اتار چڑھاؤ آیا"},
+{"ar":"It reached a peak of 90 percent in 2015.","roman":"reecht uh PEEK","en":"reached a peak = got to its highest point","ur":"بلند ترین سطح پر پہنچا","note":"Lowest point: hit a low of …"},
+{"ar":"Car use accounted for almost half of all journeys.","roman":"uh-KOWN-tid for","en":"accounted for = made up / was (a part of the total)","ur":"کا حصہ تھا","note":"Very useful for pie charts."},
+{"ar":"By contrast, spending on transport was the lowest.","roman":"by KON-trast","en":"by contrast = comparing two very different things","ur":"اس کے برعکس"},
+{"ar":"Overall, the number of tourists increased over the period.","roman":"OH-ver-awl","en":"Overview sentence: the main trend, no numbers","ur":"مجموعی طور پر","note":"No overview = maximum Band 5 for Task Achievement."}
+]},
+{"id":"en-l03","type":"lesson","lang":"en","level":"Starter","day":3,"title":"Letters (General Training Task 1)","phrases":[
+{"ar":"Dear Sir or Madam,","roman":"deer SUR or MAD-um","en":"Formal letter: you don't know the name","ur":"محترم جناب / محترمہ","note":"End with: Yours faithfully,"},
+{"ar":"Dear Mr Khan,","roman":"deer MIS-ter KHAN","en":"Semi-formal: you know the name","ur":"محترم جناب خان","note":"End with: Yours sincerely,"},
+{"ar":"I am writing to complain about the service I received last week.","roman":"I am RY-ting to kum-PLAYN","en":"First line: say why you are writing","ur":"میں اس سروس کی شکایت کے لیے لکھ رہا ہوں","note":"Other purposes: to request, to apply for, to inform you that…"},
+{"ar":"I would be grateful if you could send me a full refund.","roman":"I wud bee GRAYT-ful","en":"Polite formal request","ur":"اگر آپ مکمل رقم واپس کر دیں تو میں شکر گزار ہوں گا"},
+{"ar":"I look forward to hearing from you.","roman":"I look FOR-wud to HEER-ing","en":"Formal ending before 'Yours faithfully'","ur":"آپ کے جواب کا منتظر ہوں","note":"Not 'to hear'. After 'look forward to' use -ing."},
+{"ar":"How are you? It's been ages since we last spoke.","roman":"its bin AY-jiz","en":"Informal opening to a friend","ur":"کیسے ہو؟ بات کیے کافی عرصہ ہو گیا","note":"Informal letter to a friend: Dear Ahmed, … Best wishes,"},
+{"ar":"I'm writing to invite you to my brother's wedding in Lahore.","roman":"in-VITE","en":"Informal purpose: invitation","ur":"میں تمہیں اپنے بھائی کی شادی پر بلانے کے لیے لکھ رہا ہوں"},
+{"ar":"Unfortunately, the heater in my flat has stopped working.","roman":"un-FOR-chuh-nut-lee","en":"Explaining a problem","ur":"بدقسمتی سے","note":"Every bullet point in the task must be covered, or you lose marks."},
+{"ar":"Could you please let me know when someone can repair it?","roman":"kud yoo PLEEZ","en":"Polite request for action","ur":"کیا آپ مجھے بتا سکتے ہیں کہ کب کوئی اسے ٹھیک کر سکتا ہے؟"},
+{"ar":"Please find attached a copy of my receipt.","roman":"uh-TACHT","en":"Formal: mentioning an attached document","ur":"براہ کرم رسید کی کاپی منسلک دیکھیں"}
+]},
+{"id":"en-l04","type":"lesson","lang":"en","level":"Starter","day":4,"title":"Opinions & arguments (Task 2)","phrases":[
+{"ar":"In my opinion, governments should invest more in public transport.","roman":"in my uh-PIN-yun","en":"Giving your opinion","ur":"میری رائے میں","note":"Opinion essays: say your view clearly in the introduction AND the conclusion."},
+{"ar":"I strongly believe that education should be free for everyone.","roman":"I STRONG-lee bi-LEEV","en":"A strong opinion","ur":"مجھے پختہ یقین ہے"},
+{"ar":"It is often argued that social media harms young people.","roman":"it iz OF-un AR-gyood","en":"Introducing other people's view","ur":"اکثر کہا جاتا ہے","note":"Discussion essays: present one view, then the other, then yours."},
+{"ar":"Some people think that university is a waste of money.","roman":"sum PEE-pul THINK","en":"Introducing one side","ur":"کچھ لوگوں کا خیال ہے"},
+{"ar":"There are several reasons why this is the case.","roman":"SEV-rul REE-zunz","en":"Starting to explain reasons","ur":"اس کی کئی وجوہات ہیں"},
+{"ar":"The main advantage of this is that it reduces pollution.","roman":"the MAYN ad-VAAN-tij","en":"Stating the key benefit","ur":"اس کا بنیادی فائدہ یہ ہے"},
+{"ar":"A major drawback is the high cost.","roman":"uh MAY-jer DRAW-bak","en":"drawback = disadvantage","ur":"ایک بڑا نقصان / خامی"},
+{"ar":"This means that fewer people can afford it.","roman":"this MEENZ","en":"Explaining a result of your point","ur":"اس کا مطلب ہے","note":"Idea → explain → example. This is how you build a Band 7 paragraph."},
+{"ar":"To a certain extent, I agree with this view.","roman":"to uh SUR-tun ik-STENT","en":"Partly agreeing","ur":"کسی حد تک","note":"Fine for 'To what extent do you agree?' questions, but stay consistent."},
+{"ar":"It is clear that both sides have valid points.","roman":"VAL-id POYNTS","en":"valid = reasonable, acceptable","ur":"دونوں طرف کے دلائل درست ہیں"}
+]},
+{"id":"en-l05","type":"lesson","lang":"en","level":"Starter","day":5,"title":"Speaking: sound natural","phrases":[
+{"ar":"That's an interesting question. Let me think for a second.","roman":"let mee THINK","en":"Buying time (better than silence)","ur":"اچھا سوال ہے۔ ایک لمحہ سوچنے دیں","note":"Use once or twice in the test, not for every answer."},
+{"ar":"To be honest, I've never really thought about it.","roman":"to bee ON-ist","en":"Natural opener for a new idea","ur":"سچ پوچھیں تو","note":"Then still give an answer!"},
+{"ar":"Well, it depends on the situation.","roman":"it di-PENDZ on","en":"Showing a balanced answer","ur":"یہ صورتحال پر منحصر ہے","note":"Then give both cases: 'If…, but if…'."},
+{"ar":"I'd say that I'm more of a morning person.","roman":"ID say","en":"I'd say = I think (softer)","ur":"میں کہوں گا کہ"},
+{"ar":"I'm really into photography these days.","roman":"I'm RIL-ee IN-too","en":"be into something = like it a lot","ur":"مجھے آج کل فوٹوگرافی کا بہت شوق ہے"},
+{"ar":"I'm not a big fan of fast food.","roman":"not uh big FAN","en":"Saying you don't like something (natural)","ur":"مجھے فاسٹ فوڈ کچھ خاص پسند نہیں"},
+{"ar":"Back when I was a child, we used to play cricket every evening.","roman":"we YOOST to","en":"used to = past habit","ur":"بچپن میں ہم ہر شام کرکٹ کھیلا کرتے تھے","note":"Past tense is tested. 'Used to' shows grammar range."},
+{"ar":"Sorry, could you repeat the question, please?","roman":"kud yoo ri-PEET","en":"Asking the examiner to repeat (allowed)","ur":"معاف کیجیے، کیا آپ سوال دہرا سکتے ہیں؟"},
+{"ar":"What I mean is, it's easier to stay in touch.","roman":"wot I MEEN iz","en":"Correcting or explaining yourself","ur":"میرا مطلب یہ ہے کہ","note":"Self-correction is fine. Examiners like it."},
+{"ar":"If I had more free time, I would learn to swim.","roman":"if I HAD … I WUD","en":"Second conditional (imaginary)","ur":"اگر میرے پاس زیادہ وقت ہوتا تو میں تیرنا سیکھتا","note":"Great for Band 7 grammar: If + past, would + verb."}
+]},
+{"id":"en-l06","type":"lesson","lang":"en","level":"Starter","day":6,"title":"Topic: work, study & technology","phrases":[
+{"ar":"I work as a systems engineer for an IT company in Dubai.","roman":"SIS-tumz en-ji-NEER","en":"Describing your job","ur":"میں دبئی میں ایک آئی ٹی کمپنی میں سسٹمز انجینئر ہوں","note":"Say 'work AS a …', not 'work like a …'."},
+{"ar":"My job involves managing servers and solving technical problems.","roman":"in-VOLVZ","en":"involves = includes as a part of the job","ur":"میرے کام میں شامل ہے"},
+{"ar":"I'm responsible for keeping our clients' systems secure.","roman":"ri-SPON-si-bul","en":"responsible for = it is my duty","ur":"میں ذمہ دار ہوں"},
+{"ar":"It can be quite demanding, but it's very rewarding.","roman":"di-MAAN-ding · ri-WOR-ding","en":"demanding = hard work; rewarding = satisfying","ur":"مشکل مگر اطمینان بخش","note":"Great adjective pair for Speaking Part 1."},
+{"ar":"Meeting deadlines is the most stressful part.","roman":"DED-linez","en":"deadline = the time something must be finished","ur":"آخری تاریخ / ڈیڈ لائن"},
+{"ar":"I'd like to gain more qualifications in cloud computing.","roman":"kwol-i-fi-KAY-shunz","en":"qualifications = certificates, degrees","ur":"اسناد / قابلیتیں"},
+{"ar":"Technology has made communication faster and cheaper.","roman":"tek-NOL-uh-jee","en":"Common Task 2 idea","ur":"ٹیکنالوجی نے رابطہ تیز اور سستا کر دیا ہے"},
+{"ar":"People are becoming too dependent on their smartphones.","roman":"di-PEN-dunt on","en":"dependent on = need it too much","ur":"پر حد سے زیادہ انحصار"},
+{"ar":"Online learning gives students more flexibility.","roman":"flek-si-BIL-i-tee","en":"flexibility = freedom to choose when and how","ur":"لچک / آسانی"},
+{"ar":"Artificial intelligence may replace some routine jobs.","roman":"ar-ti-FISH-ul in-TEL-i-juns","en":"AI may do simple, repeated jobs instead of people","ur":"مصنوعی ذہانت کچھ معمول کی نوکریوں کی جگہ لے سکتی ہے"}
+]}
+]

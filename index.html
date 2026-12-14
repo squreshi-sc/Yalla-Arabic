@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;700&family=Noto+Nastaliq+Urdu:wght@400;600&family=Reem+Kufi:wght@600&family=Manrope:wght@400;600;700&display=swap">
 <style>
-/* v2.5: new topics. v2.4: offline updates only when you tap Update. v2.3: offline mode. v2.2: Arabic, German, French via the Language menu. Layout: one narrow column — header with progress tiles, sticky toolbar (level, unit, speed), five tabs (Lessons, Dialogues, Quiz, Speak, Search). Palm green + date brown on pale sand. v2.0 */
+/* v2.6: English (IELTS Academic + General Training). v2.5: new topics. v2.4: offline updates only when you tap Update. v2.3: offline mode. v2.2: Arabic, German, French via the Language menu. Layout: one narrow column — header with progress tiles, sticky toolbar (level, unit, speed), five tabs (Lessons, Dialogues, Quiz, Speak, Search). Palm green + date brown on pale sand. v2.0 */
 :root{
   --bg:#F2F4F1; --surface:#FFFFFF; --ink:#18231F; --muted:#5C6B65; --line:#DCE3DE;
   --accent:#0E6A57; --accent-soft:#E1EFEA; --date:#8E5226; --date-soft:#F5E9DF; --on-accent:#FFFFFF;
@@ -142,6 +142,33 @@ textarea,input[type="search"]{width:100%;min-width:0;font:inherit;font-size:17px
 .off-prog{grid-column:1/-1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
 .off-prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
 footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:4px}
+.on-ielts .f-unit,.on-ielts .f-speed,.on-ielts .f-rep,.on-ielts .f-test,.on-ielts .f-level{display:none}
+.target.long{font-size:17px;font-weight:600;line-height:1.55}
+.ielts-sec{display:flex;flex-direction:column;gap:14px}
+.ielts-sec h3{margin:0;font-size:18px}
+.ielts-sec .prompt{background:var(--accent-soft);border-radius:10px;padding:12px 14px;font-weight:600}
+.ielts-sec details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--surface)}
+.ielts-sec summary{cursor:pointer;font-weight:700;color:var(--accent)}
+.ielts-sec .model{white-space:pre-wrap;line-height:1.7;margin-top:8px}
+.ielts-sec ul,.ielts-sec ol{margin:0;padding-left:20px}
+.ielts-sec li{margin:3px 0}
+.ielts-sec .passage p{margin:0 0 10px;line-height:1.7}
+.ielts-sec textarea.essay{font-size:16px;min-height:260px;resize:vertical;line-height:1.6}
+.qitem{display:flex;flex-direction:column;gap:6px;padding:10px 0;border-top:1px solid var(--line)}
+.qitem:first-child{border-top:none}
+.qitem .qq{font-weight:600}
+.qitem input[type=text]{font:inherit;font-size:16px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:320px}
+.qitem.ok input,.qitem.ok select{border-color:var(--good);background:var(--good-soft)}
+.qitem.no input,.qitem.no select{border-color:var(--bad);background:var(--bad-soft)}
+.qitem select{font:inherit;font-size:15px;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:100%}
+.qitem .why{font-size:13px;color:var(--muted)}
+.qitem.ok .why{color:var(--good)} .qitem.no .why{color:var(--bad)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--date)}
+.chart svg{width:100%;height:auto;max-width:640px}
+.chart text{fill:var(--muted);font-size:11px;font-family:var(--f-body)}
+.ov{display:grid;gap:10px}
+.ov .box{gap:4px}
+.ov b{font-size:16px}
 @media (max-width:640px){
   h1{font-size:26px} h1 .ar{font-size:28px}
   header p{font-size:13px}
@@ -176,7 +203,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
 
   <div class="bar">
     <div class="toolbar">
-      <label class="field f-lang"><span>Language</span><select id="langSel"><option value="ar">Arabic</option><option value="de">German</option><option value="fr">French</option></select></label>
+      <label class="field f-lang"><span>Language</span><select id="langSel"><option value="ar">Arabic</option><option value="de">German</option><option value="fr">French</option><option value="en">English (IELTS)</option></select></label>
       <label class="field f-level"><span>Level</span><select id="levelSel"><option value="Starter">Starter</option><option value="Medium">Medium</option><option value="Advanced">Advanced</option></select></label>
       <label class="field f-unit"><span id="unitLbl">Lesson</span><select id="unitSel"></select></label>
       <label class="field f-speed"><span>Speed</span><select id="speedSel"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
@@ -189,6 +216,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
       <button role="tab" data-tab="quiz" aria-selected="false">Quiz</button>
       <button role="tab" data-tab="speak" aria-selected="false">Speak</button>
       <button role="tab" data-tab="search" aria-selected="false">Search</button>
+      <button role="tab" data-tab="ielts" aria-selected="false" id="tabIelts" hidden>IELTS</button>
     </nav>
   </div>
 
@@ -273,6 +301,18 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     <div class="cards" id="results"></div>
   </section>
 
+  <!-- IELTS (English only) -->
+  <section class="panel" id="tab-ielts" role="tabpanel" hidden>
+    <div class="box">
+      <div class="row"><span class="lbl">My test</span>
+        <span class="chips" id="iTest"><button data-v="academic" aria-pressed="true">Academic</button><button data-v="general" aria-pressed="false">General Training</button></span></div>
+      <div class="row"><span class="lbl">Practise</span>
+        <span class="chips" id="iSec"><button data-v="overview" aria-pressed="true">Test guide</button><button data-v="writing" aria-pressed="false">Writing</button><button data-v="reading" aria-pressed="false">Reading</button><button data-v="listening" aria-pressed="false">Listening</button></span></div>
+      <p class="hint small">Speaking practice is in the <b>Dialogues</b> tab (Part 1, Part 2 cue cards, Part 3). Vocabulary and phrases are in <b>Lessons</b>. Use Level to switch between Band 6 and Band 7+.</p>
+    </div>
+    <div class="ielts-sec" id="iBody"><p class="hint">Loading…</p></div>
+  </section>
+
   <section class="box" id="offBox">
     <h2>Offline mode</h2>
     <p class="hint small">Download a language once on Wi-Fi. After that, lessons, dialogues, all audio, car mode, quiz, role-play and Record me work with no internet. Check me and the Speak tab still need internet.</p>
@@ -282,7 +322,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
 
   <footer>
     <span>On your phone, use "Add to Home Screen" to open this like an app. Car mode keeps playing with the screen locked.</span>
-    <span>Your progress is saved on this device. Version 2.5 · <a href="https://github.com/squreshi-sc/Yalla-Arabic/releases" target="_blank" rel="noopener" style="color:inherit">all versions</a></span>
+    <span>Your progress is saved on this device. Version 2.6 · <a href="https://github.com/squreshi-sc/Yalla-Arabic/releases" target="_blank" rel="noopener" style="color:inherit">all versions</a></span>
   </footer>
 </div>
 
@@ -303,8 +343,13 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
          variety:"standard German (Germany) for travel and daily life", wow:"Sehr gut!", good:"Gut gemacht!", rtl:false, levels:["Starter","Medium","Advanced"]},
     fr: {name:"French", code:"FR", sr:"fr-FR", gt:"fr", brand:"Allez", alt:"Français", title:"Allez – French",
          tag:"French for travel and daily life · Français · Say it · English · اردو", seg:"Français (correct me)", ph:"Ou tapez ici…",
-         variety:"standard French (France) for travel and daily life", wow:"Très bien !", good:"Bravo !", rtl:false, levels:["Starter","Medium","Advanced"]}
+         variety:"standard French (France) for travel and daily life", wow:"Très bien !", good:"Bravo !", rtl:false, levels:["Starter","Medium","Advanced"]},
+    en: {name:"English", code:"EN", sr:"en-GB", gt:"en", brand:"IELTS Ready", alt:"Academic · General Training", title:"IELTS Ready – English",
+         tag:"IELTS Academic & General Training · Speaking · Writing · Reading · Listening · اردو", seg:"English (check my answer)", ph:"Or type your answer here…",
+         variety:"English for the IELTS test", wow:"Excellent!", good:"Well done!", rtl:false, levels:["Starter","Medium","Advanced"],
+         lvName:{Starter:"Band 6", Medium:"Band 7+", Advanced:"Band 8+"}, btn:{ar:"Listen", ar_slow:"Slow", en:"Meaning"}}
   };
+  const lvLabel = (lv, lg) => (LANGS[lg || lang].lvName || {})[lv] || lv;
 
   let lang = get("ya-lang","ar"); if (!LANGS[lang]) lang = "ar";
   let units = [], all = [], level = get("ya-level","Starter"), mode = "lesson", cur = null;
@@ -395,7 +440,8 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     if (!navigator.onLine){ fbSet(fb, "bad", el("span",null,"Check me needs internet (it uses Google's speech service). Offline, use Record me and compare with the native voice.")); return; }
     let sr; try { sr = new SRx(); } catch(e){ fbSet(fb, "bad", el("span",null,"Speech check isn't available in this browser. Use Record me instead.")); return; }
     const pl = LANGS[p._lang || "ar"];
-    sr.lang = pl.sr; sr.interimResults = true; sr.maxAlternatives = 5; sr.continuous = false;
+    const longT = p.ar.length > 120;
+    sr.lang = pl.sr; sr.interimResults = true; sr.maxAlternatives = longT ? 1 : 5; sr.continuous = longT;
     let finals = [], interim = "", err = null, gotSound = false;
     const live = el("span",null,"Listening… say the phrase now.");
     fbSet(fb, "self", live);
@@ -404,6 +450,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     sr.onresult = e => {
       finals = []; interim = "";
       for (let i=0;i<e.results.length;i++){ const r = e.results[i]; if (r.isFinal){ for (let j=0;j<r.length;j++) finals.push(r[j].transcript); } else interim += r[0].transcript; }
+      if (longT && finals.length){ finals = [finals.join(" ") + (interim ? " " + interim : "")]; }
       if (interim) live.textContent = "Hearing: " + interim;
     };
     sr.onerror = e => { err = e.error; };
@@ -428,7 +475,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     try { sr.start(); } catch(e){ fbSet(fb, "bad", el("span",null,"Couldn't start the speech check. Try again.")); return; }
     active = { btn, stop: () => { try { sr.stop(); } catch(e){} } };
     btn.classList.add("on"); btn.textContent = "Listening…";
-    setTimeout(() => { if (active && active.btn === btn) active.stop(); }, 9000);
+    setTimeout(() => { if (active && active.btn === btn) active.stop(); }, Math.min(150000, Math.max(9000, p.ar.length * 85)));
   }
   async function recordMe(p, key, btn, mineBtn, fb, markLearned){
     if (active && active.btn === btn){ active.stop(); return; }
@@ -456,7 +503,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     rec.start();
     active = { btn, stop: () => { if (rec.state === "recording") rec.stop(); } };
     btn.classList.add("on"); btn.textContent = "Stop";
-    setTimeout(() => { if (active && active.btn === btn) active.stop(); }, 8000);
+    setTimeout(() => { if (active && active.btn === btn) active.stop(); }, Math.min(150000, Math.max(8000, p.ar.length * 90)));
   }
   function compare(p, url, mineBtn){
     if (p.audio?.ar) play(p.audio.ar, null, () => setTimeout(() => play(url, mineBtn), 400));
@@ -469,14 +516,15 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     const c = el("article","card"); if (learned.has(key)) c.classList.add("learned");
     if (U.type === "dialogue") c.classList.add(p.g === "you" ? "you" : "them");
     const pl = LANGS[langOf(U)];
-    if (showFrom) c.append(el("div","from",`${pl.name} · ${lvOf(U)} · ${KIND[U.type]} ${U.day}: ${U.title||""}`));
+    if (showFrom) c.append(el("div","from",`${pl.name} · ${lvLabel(lvOf(U), langOf(U))} · ${KIND[U.type]} ${U.day}: ${U.title||""}`));
     if (U.type === "dialogue") c.append(el("div","who", p.g === "you" ? "You" : (p.who || "")));
-    const tx = el("div", pl.rtl ? "arabic" : "target", p.ar); tx.lang = langOf(U);
+    const tx = el("div", (pl.rtl ? "arabic" : "target") + (p.ar.length > 90 ? " long" : ""), p.ar); tx.lang = langOf(U);
     c.append(tx, el("div","roman",p.roman||""), el("div","en",p.en||""));
     if (p.ur){ const u=el("div","ur",p.ur); u.lang="ur"; c.append(u); }
     if (p.note) c.append(el("div","note",p.note));
     const s = el("div","speak");
-    [[pl.code,"ar"],[pl.code+" slow","ar_slow"],["EN","en"],["اردو","ur"]].forEach(([lab,k])=>{
+    const bl = pl.btn || {};
+    [[bl.ar || pl.code,"ar"],[bl.ar_slow || pl.code+" slow","ar_slow"],[bl.en || "EN","en"],["اردو","ur"]].forEach(([lab,k])=>{
       if (!p.audio||!p.audio[k]) return;
       const b = el("button",null,lab); b.onclick = () => { stopRoleplay(); play(p.audio[k], b); }; s.append(b);
     });
@@ -527,9 +575,12 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     const list = inView(), i = list.indexOf(cur);
     $("#unitTitle").textContent = `${KIND[mode]} ${cur.day}: ${cur.title||""}`;
     $("#unitScene").textContent = cur.scene || ""; $("#unitScene").hidden = !cur.scene;
-    $("#pos").textContent = `${level} level · ${KIND[mode].toLowerCase()} ${i+1} of ${list.length}`;
-    $("#carInfo").textContent = isD
+    $("#pos").textContent = `${lvLabel(level)} · ${KIND[mode].toLowerCase()} ${i+1} of ${list.length}`;
+    $("#carInfo").textContent = isD && lang === "en"
+      ? `Part 1: hear the examiner and the model answers. Part 2: the examiner asks, you answer in the pause, then you hear the model answer. Works with the screen locked.`
+      : isD
       ? `Part 1: listen to the whole dialogue with English. Part 2: the other person speaks and you answer in the pauses. Works with the screen locked.`
+      : lang === "en" ? `Lesson ${cur.day} (${cur.phrases.length} phrases): each phrase, slowly, its meaning and Urdu, then a pause for you to repeat.`
       : `Lesson ${cur.day} (${cur.phrases.length} phrases): ${L().name}, slow ${L().name}, English, Urdu, then a pause for you to repeat.`;
     if (track.dataset.id !== cur.id){ track.src = cur.track; track.dataset.id = cur.id; }
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({title:`${KIND[mode]} ${cur.day}: ${cur.title||""}`, artist:L().brand});
@@ -541,7 +592,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
   $("#levelSel").onchange = e => { level = e.target.value; put("ya-level", level); fillUnits(); render(); };
   function fillLevels(){
     const lvSel = $("#levelSel");
-    [...lvSel.options].forEach(o => { const n = units.filter(U => langOf(U) === lang && lvOf(U) === o.value).length; o.disabled = !n; o.textContent = n ? o.value : `${o.value} (coming soon)`; });
+    [...lvSel.options].forEach(o => { const n = units.filter(U => langOf(U) === lang && lvOf(U) === o.value).length; o.disabled = !n; o.textContent = n ? lvLabel(o.value) : `${lvLabel(o.value)} (coming soon)`; });
     if (!units.some(U => langOf(U) === lang && lvOf(U) === level)) level = "Starter";
     lvSel.value = level;
   }
@@ -552,9 +603,13 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     $("#brand").textContent = c.brand;
     const alt = $("#brandAlt"); alt.textContent = c.alt; alt.className = c.rtl ? "ar" : "alt"; alt.lang = lang;
     $("#tagline").textContent = c.tag;
+    $("#tabIelts").hidden = lang !== "en";
+    if (lang !== "en" && !$("#tab-ielts").hidden) showTab("lesson");
     $("#qReadLbl").textContent = c.name;
     $("#segTarget").textContent = c.seg;
-    $("#speakHint").textContent = `Speak in English or Urdu to get the ${c.name}. Speak in ${c.name}, even broken ${c.name}, to get corrected.`;
+    $("#speakHint").textContent = lang === "en" ? "Answer an IELTS question out loud (choose English) to get a band estimate and corrections, or speak Urdu to get the English." : `Speak in English or Urdu to get the ${c.name}. Speak in ${c.name}, even broken ${c.name}, to get corrected.`;
+    $("#seg button[data-lang=en-US]").hidden = lang === "en";
+    if (lang === "en" && talkLang === "en-US") talkLang = "target";
     $("#speakHint2").textContent = `Claude gives the ${c.variety.split(" for ")[0]} with an easy pronunciation guide and explains your mistakes. Google gives a quick translation with a speaker button.`;
   }
   $("#langSel").onchange = e => {
@@ -619,7 +674,9 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     $$(".tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab===name)));
     const learnTab = name === "lesson" || name === "dialogue";
     $("#tab-learn").hidden = !learnTab;
-    ["quiz","speak","search"].forEach(t => $("#tab-"+t).hidden = t !== name);
+    ["quiz","speak","search","ielts"].forEach(t => $("#tab-"+t).hidden = t !== name);
+    if (name === "ielts") ieltsShow(); else ieStopTimer();
+    document.body.classList.toggle("on-ielts", name === "ielts");
     if (learnTab && name !== mode){ mode = name; if (units.length){ fillUnits(); render(); } }
     if (!learnTab) stopRoleplay();
     $("#qScope button[data-v=unit]").textContent = mode === "dialogue" ? "This dialogue" : "This lesson";
@@ -633,8 +690,8 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
   let Q = [], qi = 0, score = 0, wrong = [];
   function startQuiz(){
     const scope = pick("#qScope"), type = pick("#qType");
-    const la = langAll(), levelPool = la.filter(x => lvOf(x.U) === level);
-    let pool = scope === "unit" ? all.filter(x => x.U === cur) : scope === "weak" ? levelPool.filter(x => !learned.has(x.id)) : levelPool;
+    const la = langAll().filter(x => x.p.en && (lang !== "en" || x.U.type === "lesson")), levelPool = la.filter(x => lvOf(x.U) === level);
+    let pool = scope === "unit" ? la.filter(x => x.U === cur) : scope === "weak" ? levelPool.filter(x => !learned.has(x.id)) : levelPool;
     if (pool.length < 4) pool = levelPool.length >= 4 ? levelPool : la;
     if (la.length < 4) return;
     const distractPool = levelPool.length >= 8 ? levelPool : la;
@@ -708,6 +765,11 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
   }
   $$("#seg button").forEach(b => b.onclick = () => setLang(b.dataset.lang));
   function claudePrompt(text){
+    if (lang === "en"){
+      const me = "I am Shakeel, a Pakistani IT professional in the UAE (I speak Urdu, Punjabi and English). I am preparing for the IELTS test.";
+      if (talkLang === "target") return `${me}\n\nHere is my spoken answer to an IELTS Speaking question (from speech recognition, so small errors may be the microphone):\n"${text}"\n\nPlease act as an IELTS examiner:\n1. Estimate my band for Fluency & coherence, Vocabulary, and Grammar (pronunciation can't be judged from text).\n2. List my grammar and word-choice mistakes with corrections.\n3. Rewrite my answer at Band 7.5 using my own ideas.\n4. Give 3 useful phrases I could have used.\nKeep it short and practical.`;
+      return `${me}\n\nHow do I say this (Urdu) in natural English, suitable for IELTS Speaking?\n"${text}"\n\nGive a simple version and a Band 7+ version, and explain any useful words in Urdu. Keep it short.`;
+    }
     if (lang !== "ar"){
       const c = L(), who2 = `I am Shakeel, a Pakistani IT professional in Dubai (I speak Urdu, Punjabi and English). I am learning to SPEAK ${c.variety}.`;
       if (talkLang === "target") return `${who2}\n\nHere is my attempt at saying something in ${c.name} (it came from speech recognition, so it may have errors):\n"${text}"\n\nPlease:\n1. Guess what I meant, in English.\n2. Give the correct ${c.name} version plus an easy pronunciation guide.\n3. Briefly explain my mistakes in simple English with Urdu hints.\nKeep it short.`;
@@ -723,7 +785,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     const t = said.value.trim(); const c = $("#toClaude"), g = $("#toGoogle");
     if (!t){ c.href = "#"; g.href = "#"; return; }
     c.href = "https://claude.ai/new?q=" + encodeURIComponent(claudePrompt(t));
-    const sl = talkLang === "target" ? L().gt : talkLang.slice(0,2), tl = talkLang === "target" ? "en" : L().gt;
+    const sl = talkLang === "target" ? L().gt : talkLang.slice(0,2), tl = talkLang === "target" ? (lang === "en" ? "ur" : "en") : L().gt;
     g.href = `https://translate.google.com/?sl=${sl}&tl=${tl}&text=${encodeURIComponent(t)}&op=translate`;
   }
   said.addEventListener("input", updateLinks);
@@ -842,6 +904,170 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
   }
   offInit();
 
+
+  /* ---------- IELTS practice (English only) ---------- */
+  let IE = null, ieLoading = null, ieTimer = null;
+  let ieTest = get("ya-ielts-test", "academic"), ieSec = get("ya-ielts-sec", "overview");
+  const ieNorm = s => (s||"").toLowerCase().replace(/[^a-z0-9./ ]/g," ").replace(/\s+/g," ").trim();
+  function ieChips(id, val, set){
+    $$(id+" button").forEach(b => { b.setAttribute("aria-pressed", String(b.dataset.v === val)); b.onclick = () => { set(b.dataset.v); ieRender(); }; });
+  }
+  async function ieLoad(){
+    if (IE) return IE;
+    if (!ieLoading) ieLoading = fetch("ielts.json", {cache:"no-cache"}).then(r => r.json()).then(j => (IE = j));
+    return ieLoading;
+  }
+  async function ieltsShow(){
+    try { await ieLoad(); ieRender(); }
+    catch(e){ ieLoading = null; $("#iBody").replaceChildren(el("p","hint","Couldn't load the IELTS practice. Check your connection and reload.")); }
+  }
+  function ieStopTimer(){ if (ieTimer){ clearInterval(ieTimer); ieTimer = null; } }
+  function ieTimerUI(minutes, onEnd){
+    const wrap = el("div","row"), lab = el("span","timer", `${minutes}:00`), btn = el("button",null,`Start ${minutes}-minute timer`);
+    let left = minutes*60;
+    btn.onclick = () => {
+      if (ieTimer){ ieStopTimer(); btn.textContent = "Resume timer"; return; }
+      btn.textContent = "Pause timer";
+      ieTimer = setInterval(() => {
+        left--; lab.textContent = `${Math.floor(Math.max(left,0)/60)}:${String(Math.max(left,0)%60).padStart(2,"0")}`;
+        if (left <= 0){ ieStopTimer(); lab.textContent = "Time's up!"; btn.textContent = "Restart"; left = minutes*60; if (onEnd) onEnd(); }
+      }, 1000);
+    };
+    wrap.append(btn, lab); return wrap;
+  }
+  function ieList(items, ordered){ const l = el(ordered ? "ol" : "ul"); items.forEach(t => l.append(el("li",null,t))); return l; }
+  function ieDetails(title, ...nodes){ const d = el("details"); d.append(el("summary",null,title), ...nodes); return d; }
+  function ieChart(ch){
+    const W = 600, H = 300, pl = 44, pr = 16, pt = 30, pb = 54, NS = "http://www.w3.org/2000/svg";
+    const max = Math.ceil(Math.max(...ch.series.flatMap(s => s.values)) / 20) * 20 || 100;
+    const svg = document.createElementNS(NS, "svg"); svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("role","img"); svg.setAttribute("aria-label", ch.title);
+    const mk = (t, at) => { const e = document.createElementNS(NS, t); Object.entries(at).forEach(([k,v]) => e.setAttribute(k, v)); svg.append(e); return e; };
+    const X = i => pl + i * (W - pl - pr) / (ch.x.length - 1), Y = v => pt + (H - pt - pb) * (1 - v / max);
+    const cols = ["#0E6A57","#C2691F","#5B5BD6"], dash = ["", "6 4", "2 4"];
+    for (let v = 0; v <= max; v += 20){ mk("line",{x1:pl,x2:W-pr,y1:Y(v),y2:Y(v),stroke:"currentColor","stroke-opacity":.15}); mk("text",{x:pl-6,y:Y(v)+4,"text-anchor":"end"}).textContent = v + (ch.unit||""); }
+    ch.x.forEach((x,i) => { mk("text",{x:X(i),y:H-pb+18,"text-anchor":"middle"}).textContent = x; });
+    ch.series.forEach((s,k) => {
+      mk("polyline",{points:s.values.map((v,i) => `${X(i)},${Y(v)}`).join(" "),fill:"none",stroke:cols[k%3],"stroke-width":2.5,"stroke-dasharray":dash[k%3]});
+      s.values.forEach((v,i) => mk("circle",{cx:X(i),cy:Y(v),r:3.5,fill:cols[k%3]}));
+      const lx = pl + k * 150; mk("line",{x1:lx,x2:lx+24,y1:H-14,y2:H-14,stroke:cols[k%3],"stroke-width":2.5,"stroke-dasharray":dash[k%3]});
+      mk("text",{x:lx+30,y:H-10}).textContent = s.name;
+    });
+    mk("text",{x:pl,y:16,"font-weight":700}).textContent = ch.title;
+    const box = el("div","chart"); box.append(svg); if (ch.note) box.append(el("p","hint small",ch.note)); return box;
+  }
+  function ieWriting(){
+    const list = IE.writing.filter(w => w.test === "both" || w.test === ieTest);
+    return list.map(w => {
+      const box = el("div","box");
+      box.append(el("h3",null,w.title), el("div","prompt",w.prompt));
+      if (w.chart) box.append(ieChart(w.chart));
+      box.append(ieDetails("How to plan it", ieList(w.plan, true)), ieDetails("Examiner tips", ieList(w.tips)));
+      const model = el("div","model",w.model);
+      const words = w.model.trim().split(/\s+/).length;
+      box.append(ieDetails(`Model answer (${words} words, about Band 8)`, model));
+      const ta = el("textarea","essay"); ta.placeholder = `Write your answer here (at least ${w.min_words} words). It's saved on this device.`;
+      ta.value = get("ya-ielts-draft-" + w.id, "");
+      const cnt = el("span","hint small"), fbLink = el("a","btn primary","Get band score from Claude");
+      fbLink.target = "_blank"; fbLink.rel = "noopener";
+      const upd = () => {
+        const n = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0;
+        cnt.textContent = `${n} words` + (n && n < w.min_words ? ` · ${w.min_words - n} more needed` : n ? " · length OK" : "");
+        cnt.style.color = n && n < w.min_words ? "var(--bad)" : "";
+        put("ya-ielts-draft-" + w.id, ta.value);
+        const testName = w.test === "general" ? "General Training" : w.test === "academic" ? "Academic" : (ieTest === "general" ? "General Training" : "Academic");
+        const chartTxt = w.chart ? `\n\nChart data (${w.chart.title}): ` + w.chart.series.map(s => `${s.name}: ` + s.values.map((v,i) => `${w.chart.x[i]}=${v}`).join(", ")).join("; ") : "";
+        fbLink.href = "https://claude.ai/new?q=" + encodeURIComponent(`I am Shakeel, preparing for IELTS ${testName}. Please mark my Writing Task ${w.task} answer like a strict IELTS examiner.\n\nTask: ${w.prompt}${chartTxt}\n\nMy answer (${n} words):\n${ta.value.trim()}\n\nPlease give:\n1. A band (0-9) for each criterion: ${w.task === 1 ? "Task Achievement" : "Task Response"}, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy, and the overall band.\n2. My main mistakes with corrections (grammar, vocabulary, structure).\n3. The 3 most important changes to reach the next band.\n4. One improved version of my weakest paragraph.`);
+      };
+      ta.addEventListener("input", upd); upd();
+      fbLink.addEventListener("click", e => { if (!ta.value.trim()){ e.preventDefault(); cnt.textContent = "Write your answer first."; } });
+      const clear = el("button",null,"Clear"); clear.onclick = () => { if (!ta.value || confirm("Delete your answer?")){ ta.value = ""; upd(); } };
+      box.append(el("h2",null,"Your answer"), ieTimerUI(w.minutes), ta, el("div","row"));
+      box.lastChild.append(cnt, el("span","spacer"), clear, fbLink);
+      return box;
+    });
+  }
+  function ieQuestions(qs, key){
+    const wrap = el("div"), items = [];
+    qs.forEach((q, i) => {
+      const it = el("div","qitem"); it.append(el("div","qq", `${i+1}. ${q.q}`));
+      let get1;
+      if (q.type === "tfng" || q.type === "mcq" || q.type === "heading"){
+        const sel = document.createElement("select");
+        const opts = q.type === "tfng" ? ["TRUE","FALSE","NOT GIVEN"] : q.options;
+        sel.append(new Option("Choose…", ""), ...opts.map((o, j) => new Option(q.type === "mcq" ? `${"ABCD"[j]}. ${o}` : o, q.type === "tfng" ? o : String(j))));
+        it.append(sel); get1 = () => sel.value;
+        it._check = () => q.type === "tfng" ? sel.value === q.a : sel.value !== "" && +sel.value === q.a;
+        it._answer = q.type === "tfng" ? q.a : q.type === "mcq" ? `${"ABCD"[q.a]}. ${q.options[q.a]}` : q.options[q.a];
+      } else {
+        const inp = el("input"); inp.type = "text"; inp.autocomplete = "off"; inp.spellcheck = false; it.append(inp);
+        it._check = () => q.a.some(a => ieNorm(a) === ieNorm(inp.value));
+        it._answer = q.a[0];
+      }
+      const why = el("div","why"); why.hidden = true; it.append(why); it._why = why; it._q = q;
+      items.push(it); wrap.append(it);
+    });
+    const res = el("div","status"), chk = el("button","primary","Check answers"), reset = el("button",null,"Reset");
+    chk.onclick = () => {
+      let ok = 0;
+      items.forEach(it => { const good = it._check(); if (good) ok++; it.classList.toggle("ok", good); it.classList.toggle("no", !good); it._why.hidden = false; it._why.textContent = (good ? "Correct. " : `Answer: ${it._answer}. `) + it._q.why; });
+      res.textContent = `Score: ${ok} / ${items.length}` + (ok === items.length ? " – excellent!" : "");
+      res.style.fontWeight = "700";
+      const best = get("ya-ielts-best", {}); if (!(best[key] >= ok)){ best[key] = ok; put("ya-ielts-best", best); }
+    };
+    reset.onclick = () => { items.forEach(it => { it.classList.remove("ok","no"); it._why.hidden = true; it.querySelectorAll("input").forEach(x => x.value = ""); it.querySelectorAll("select").forEach(x => x.value = ""); }); res.textContent = ""; };
+    const row = el("div","row"); row.append(chk, reset);
+    const best = get("ya-ielts-best", {})[key];
+    if (best != null) res.textContent = `Your best: ${best} / ${items.length}`;
+    wrap.append(row, res); return wrap;
+  }
+  function ieReading(){
+    const list = IE.reading.filter(r => r.test === ieTest);
+    return list.map(r => {
+      const box = el("div","box"), pas = el("div","passage");
+      r.passage.forEach((t, i) => { const pp = el("p", null, t); if (i === 0 && r.test === "general") pp.style.fontWeight = "700"; pas.append(pp); });
+      box.append(el("h3",null,r.title), el("p","hint small", r.test === "academic"
+        ? "Real test: 3 passages like this, 40 questions, 60 minutes (about 20 minutes per passage). TRUE = the text says it; FALSE = the text says the opposite; NOT GIVEN = the text doesn't say."
+        : "Real test: Section 1 notices/adverts, Section 2 work texts (like this), Section 3 one long text. 40 questions, 60 minutes."),
+        ieTimerUI(r.minutes), pas, el("h2",null,"Questions"), ieQuestions(r.questions, r.id));
+      return box;
+    });
+  }
+  function ieListening(){
+    return IE.listening.map(l => {
+      const box = el("div","box"), au = document.createElement("audio");
+      au.controls = true; au.preload = "none"; if (l.audio) au.src = l.audio; au.style.width = "100%";
+      au.addEventListener("play", () => { stopClip(); track.pause(); });
+      const tr = el("div"); l.lines.forEach(x => { const pp = el("p",null,""); pp.append(el("b",null,x.who + ": "), document.createTextNode(x.text)); pp.style.margin = "0 0 8px"; tr.append(pp); });
+      box.append(el("h3",null,l.title), el("p","hint small","Same for Academic and General Training. In the real test you hear it once only: read the questions first, then play without pausing."),
+        el("div","prompt", l.scene), au, el("h2",null,"Questions"), ieQuestions(l.questions, l.id), ieDetails("Show transcript (after you check)", tr));
+      if (!l.audio) box.insertBefore(el("p","hint small","Audio isn't ready yet. It's made when the site is published."), au);
+      return box;
+    });
+  }
+  function ieOverview(){
+    const g = el("div","ov");
+    g.append(...IE.overview.map(o => {
+      const b = el("div","box"); const h = el("b",null,o.part + (o.time ? " · " + o.time : ""));
+      b.append(h, el("p","hint", o.text)); return b;
+    }));
+    const plan = el("div","box");
+    plan.append(el("b",null,"Daily plan (45 minutes)"), ieList([
+      "10 min: one Lesson (vocabulary) with Check me, or the car-mode track on your commute.",
+      "15 min: one Dialogue in role-play. Answer out loud before you see the model, then Record me and compare.",
+      "20 min: alternate days: a Writing task with the timer, or one Reading/Listening set. Send your essay to Claude for a band score.",
+      "Once a week: a full timed Writing Task 2 (40 min) and review the corrections."
+    ]));
+    g.append(plan); return [g];
+  }
+  function ieRender(){
+    ieStopTimer();
+    ieChips("#iTest", ieTest, v => { ieTest = v; put("ya-ielts-test", v); });
+    ieChips("#iSec", ieSec, v => { ieSec = v; put("ya-ielts-sec", v); });
+    if (!IE) return;
+    const nodes = ieSec === "writing" ? ieWriting() : ieSec === "reading" ? ieReading() : ieSec === "listening" ? ieListening() : ieOverview();
+    $("#iBody").replaceChildren(...nodes);
+  }
+
   /* ---------- Boot ---------- */
   setRate(rate); applyLang(); setLang(talkLang);
   fetch("lessons.json", {cache:"no-cache"}).then(r=>r.json()).then(data => {
@@ -851,7 +1077,7 @@ footer{color:var(--muted);font-size:13px;display:flex;flex-direction:column;gap:
     fillLevels();
     const tab = get("ya-tab", "lesson");
     mode = tab === "dialogue" ? "dialogue" : "lesson";
-    fillUnits(); render(); showTab(["lesson","dialogue","quiz","speak","search"].includes(tab) ? tab : "lesson");
+    fillUnits(); render(); showTab(["lesson","dialogue","quiz","speak","search"].includes(tab) || (tab === "ielts" && lang === "en") ? tab : "lesson");
   }).catch(() => { $("#unitTitle").textContent = "Couldn't load lessons. Check your connection and reload."; });
 })();
 </script>
